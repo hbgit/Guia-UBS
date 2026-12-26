@@ -25,7 +25,9 @@ COPY cms/package.json cms/
 # com uma mensagem sobre workspace ausente, onde ninguem esta olhando.
 COPY cms/web/package.json cms/web/
 COPY packer/package.json packer/
-RUN npm ci
+# O npm so cria `cms/node_modules` quando deixa algo aninhado ali, e isso muda a cada
+# lockfile. O `mkdir` garante o caminho que o estagio `production` copia.
+RUN npm ci && mkdir -p cms/node_modules
 
 # Estagio de build da interface. `arquitetura.md` §3.2 ja prescrevia um estagio de
 # build para este Dockerfile — nao e desvio da regra de nao transpilar o servidor,
@@ -65,9 +67,10 @@ CMD ["node", "--import", "tsx", "packer/src/worker.ts", "--interval", "60"]
 # CMS. Fica por ULTIMO: `docker build` sem `--target` entrega este estagio.
 FROM runtime AS production
 COPY cms/ ./cms/
-# better-auth e companhia ficam ANINHADOS em cms/node_modules (o npm nao os ica),
-# e o `.dockerignore` tira todo node_modules do contexto: sem esta linha o CMS
-# morre no boot com ERR_MODULE_NOT_FOUND 'better-auth'.
+# Dependencia que o npm deixa ANINHADA em cms/node_modules (ja foi o caso do
+# better-auth) nao vem no /app/node_modules, e o `.dockerignore` tira todo
+# node_modules do contexto: sem esta linha o CMS morre no boot com
+# ERR_MODULE_NOT_FOUND. Vazio quando o npm ica tudo para a raiz.
 COPY --from=deps /app/cms/node_modules ./cms/node_modules
 # DEPOIS do `COPY cms/` de proposito: um `cms/web/dist` velho na maquina de quem
 # constroi nunca vence o que o estagio `web` acabou de compilar. (O `.dockerignore`
