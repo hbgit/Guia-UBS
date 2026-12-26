@@ -1,238 +1,241 @@
-# Graph Report - Guia-UBS  (2026-10-28)
+# Graph Report - Guia-UBS  (2026-12-26)
 
 ## Corpus Check
-- 419 files · ~331,273 words
-- Verdict: corpus is large enough that graph structure adds value.
+- Large corpus: 514 files · ~536,603 words. Semantic extraction will be expensive (many Claude tokens). Consider running on a subfolder.
 
 ## Summary
-- 3771 nodes · 6173 edges · 218 communities (205 shown, 13 thin omitted)
-- Extraction: 98% EXTRACTED · 2% INFERRED · 0% AMBIGUOUS · INFERRED: 151 edges (avg confidence: 0.81)
-- Token cost: 542,665 input · 0 output
+- 4366 nodes · 7353 edges · 223 communities (209 shown, 14 thin omitted)
+- Extraction: 98% EXTRACTED · 2% INFERRED · 0% AMBIGUOUS · INFERRED: 138 edges (avg confidence: 0.83)
+- Token cost: 0 input · 0 output
 
 ## Community Hubs (Navigation)
-- Manual de operação e issues
-- Superfície LGPD do user.db
-- Ícones placeholder do seed
-- Testes do CMS e fixtures
-- Dependências do CMS
-- Sessão de triagem
-- Scripts de admin e golden
-- Dependências do CMS web
-- Fonte de regras do pack
-- Serviço de sync do pack
-- Testes de acessibilidade e contraste
-- Bench de inferência
-- Tela de documentos
-- Escopo e providers do app
-- Runner llama em isolate
-- Migração inicial do CMS
-- Catálogo e provisão do modelo
-- Modelos de conteúdo
-- PackStore e pack ativo
-- Paleta GubsColors
-- Harness de testes de UI
-- Configuração do Better Auth
-- Pack schema: Card
-- package.json raiz
-- Manifest do pack (Dart)
-- Providers de conteúdo
-- Serviço de publicação
-- Codegen manifest e telemetria
-- Ciclo de vida do main
-- Testes do sync service
-- Armazenamento de idioma
-- Testes do downloader de modelo
-- Procedência e tela de resultado
-- Tela de documentos legais
-- Binário de asset no CMS
-- Onboarding e provisão
-- Controlador de triagem
-- Testes de severidade
-- FSM-B de sync
-- Tela de idioma
-- Tela Como usar
-- Dispatcher de background
-- Repositório de preferências
-- Bindings FFI do shim llama
-- Registro de conteúdo do CRUD
-- Mapa de rotas
-- Pack schema: anyOf
-- Extração do packer
-- Verificador de manifest
-- Agendador de sync do modelo
-- Tela inicial
-- App Hono e 2FA
-- App React e sessão
-- Pack schema: SymptomToken
-- Pack schema: traduções
-- Dependências do packer
-- Trava progressiva de login
-- Pack schema: PackMeta
-- Pack schema: FlowStep e Outcome
-- Dependências do contract
-- Downloader do modelo
-- FSM-A de triagem
-- Roteador go_router
-- Testes de locale store
-- tsconfig do CMS web
-- RuleOnlyEngine
-- Cor e ícone por token
-- Testes do shim e decoder
-- Botão ouvir e TTS
-- Esquema do user.db
-- Downloader retomável
-- Parser de documento legal
-- Tela de composição
-- Testes do downloader retomável
-- Arquitetura: monorepo e camadas
-- Repositório de conteúdo
-- Espaço em disco
-- Speaker (TTS)
-- Testes do speaker
-- Testes da sessão de triagem
-- Conformidade da web do CMS
-- Estado de retry do sync
-- Regra de roteamento
-- CLAUDE.md e decisões
-- Login no CMS web
-- Contexto de sessão web
-- DDL do content.db
-- Pack schema: Asset e Document
-- Pack schema: RoutingRule
-- Pack schema: RoutingRuleTerm
-- Schema de conteúdo (Drizzle)
-- Shim C e bench nativo
-- Arquitetura: master do CMS
-- Caminhos do app
-- Bench de inferência (lib)
-- Tela Mais
-- Validação de regras
-- Cliente HTTP do CMS web
-- Telas de conteúdo do CMS
-- Pack schema: deprecated
-- CLI do packer
-- Severidade
-- Ações de release
-- Ícones do launcher
-- Gravador de telemetria
-- LlamaEngine
-- Testes do LlamaEngine
-- tsconfig do CMS
-- Manifest schema: limites
-- tsconfig do contract
-- SQLite nativo
-- Manifest schema: bytes
-- tsconfig do packer
-- Conteúdo ativo
-- Estado raiz do app
-- Invariantes e log de fases
-- Gerador de gatilhos
-- Simulação de regras
-- Build do pack
-- Tela Sobre
-- Testes de invariantes do banco
-- Arquitetura: pack e assinatura
-- Arquitetura: CRUD e packer
-- Redirect do roteador
-- GubsScaffold
-- Manifest schema: itens
-- Release do manifest
-- Arquitetura: roadmap do app
-- Protótipos de design
-- CI do app e termos
-- Testes de conteúdo ativo
-- Navegação da casca
-- Testes do RuleOnlyEngine
-- Tema GubsTheme
-- Testes do agendador de sync
-- Testes de i18n
-- Topologia do compose
-- Pack schema: propriedades
-- Telemetry schema: campos
-- Telemetry schema: métricas
-- Escolha do SLM (ADR-003)
-- Arquitetura: sync endurecido
-- PRD e marcos
-- Avisos de privacidade e ADRs
-- Tela de privacidade
-- Conformidade schema autoria×pack
-- Manifest schema: assinatura
-- Pack schema: ServiceDocument
-- pubspec e dependências
-- Conexão do user.db
-- Decoder do motor
-- RedFlagGate
-- Utilitário WCAG
-- Testes de telemetria
-- Permissões RBAC
-- Manifest schema: raiz
-- Arquitetura: banco master
-- Usuários-alvo e FSM-B
-- RFs de SLM e degradação
-- Tela de setup
-- Testes do verificador
-- Gerador do ícone
-- Telemetry schema: padrões
-- Arquitetura: casca do app
-- Risco, módulos e ADR-001
-- Hierarquia de motores
-- Testes da FSM-A
-- Escala de texto
-- Manifest schema: signature
-- Telemetry schema: raiz
-- Telemetry schema: metrics
-- Telemetry schema: coorte
-- Invariantes e LGPD-RF01
-- CI do contract
-- Chaves de assinatura
-- Gerador de logos
-- Manifest schema: cabeçalho
-- Gerador de placeholders
-- Privacy by Design
-- Governança LGPD no CMS
-- Editor de regra
-- Telemetry schema: required
-- Logos institucionais
-- MetricKey
-- Manifest schema: minAppBuild
-- Requisitos técnicos LGPD
-- MainActivity Android
-- Exceções
-- Interface LlamaRunner
-- Script fetch_model
-- Entrada do CMS web
-- PROGRESS.md
-- INV-6 e type safety
-- Topologia SQLite
-- README do app
-- Tabela asset (0006)
-- Tabela asset (0007)
-- Tabela venue
-- Venue
-- Result<T,E> selado
-- INV-4 offline
+- App UI Screen Tests
+- UI Contrast & Provenance Tests
+- CMS Test Support & Approval
+- Documents & Venues Screen
+- Sync Service Swap
+- Core Invariants (CLAUDE/log)
+- Seed Icon Assets
+- CMS Package Manifest
+- CMS Initial Migration
+- user.db & LGPD Surface
+- SLM Inference Bench
+- App Scope & Theme State
+- Triage Session
+- CMS Web Package Manifest
+- Spec Architecture & Phases
+- Content Repository & Active Pack
+- About & Composition Screens
+- Project Survey Issues & Plans
+- Model Download & Provisioning Tests
+- Preferences Repository
+- Llama Runner
+- Pack Store
+- Build & Onboarding Tests
+- Golden Review & Audit Actions
+- Pack Schema Localized Audio
+- Packer CLI & Validation
+- Root package.json
+- content_models cluster
+- App Bootstrap (main)
+- Packer Worker & Release
+- Sync Service Tests
+- Gubs Color Tokens
+- Institutional Realignment & ADR-005
+- CMS App Routes & Errors
+- Pack Schema JSON
+- Model Catalog
+- Resumable Downloader
+- Resumable Downloader Tests
+- release_version cluster
+- Onboarding & Model Provisioning
+- Pack Manifest Parsing
+- app_routes cluster
+- Listen Button (TTS)
+- How-To Screen
+- Contract Manifest & Telemetry
+- Content Providers
+- Gemma Legal Notices
+- Guidance Provenance Badge
+- rule_only_engine_test cluster
+- Triage Controller
+- approval-workflow cluster
+- Manifest Verification Tests
+- llama_bindings cluster
+- Binary Asset Validation
+- CMS Content Registry
+- build-pack cluster
+- conteudo cluster
+- sync_fsm cluster
+- Language Screen
+- middleware cluster
+- telas.test cluster
+- entrada cluster
+- Pack Schema Translations
+- static_content_test cluster
+- app_scope cluster
+- destination_lock cluster
+- gemma_documents_screen cluster
+- Packer Package Manifest
+- model_downloader cluster
+- Contract Package Manifest
+- model_background_sync cluster
+- triage_fsm cluster
+- app_router cluster
+- conteudo-regras.test cluster
+- CMS Web API Client
+- tsconfig cluster
+- Pack Schema Definitions
+- user_database cluster
+- Locale Store
+- triage_engine cluster
+- legal_pages cluster
+- legal cluster
+- Release Identity & Versioning
+- triage_controller cluster
+- destination_lock_test cluster
+- no_endorsement_test cluster
+- CMS Env & Admin Scripts
+- Better Auth Config & Schema
+- Pack Schema PackMeta
+- content-schema cluster
+- Packer Extract & Worker
+- disk_space cluster
+- assistant_lifecycle_test cluster
+- speaker_test cluster
+- triage_session_test cluster
+- acoes cluster
+- Pack Schema Icons & Documents
+- speaker cluster
+- Sync Schedulers
+- sync_retry_state cluster
+- routing_rule cluster
+- Triage Engine Prompt & Decoder
+- Consumer Widgets & Speech Locale
+- router_provider cluster
+- rule-validation cluster
+- 0000_content cluster
+- Pack Schema Rule Terms
+- gubs_llama cluster
+- inference_bench cluster
+- more_screen cluster
+- privacy_screen cluster
+- model_url_check cluster
+- release_permissions cluster
+- client cluster
+- severity cluster
+- token_tile cluster
+- in_memory_pack cluster
+- triggers cluster
+- campos cluster
+- 2026-10-28-issue-31-escritor-unico-parcial cluster
+- ic_launcher_monochrome cluster
+- telemetry_recorder cluster
+- llama_engine cluster
+- legal_document cluster
+- wcag cluster
+- Telemetry & L10n Tests
+- llama_engine_test cluster
+- db cluster
+- TS Config
+- Manifest Schema Properties
+- Pack Schema Routing Rules
+- Contract TypeScript Config
+- models-policy cluster
+- legal_text cluster
+- manifest_verifier cluster
+- pack_sync_scheduler_test cluster
+- Manifest Schema Artifact Refs
+- Pack Schema Venue Flow Steps
+- Packer TypeScript Config
+- pack_background_sync cluster
+- Triage & Sync FSM Tests
+- golden-import.test cluster
+- CMS Roles & Permissions
+- golden-routes.test cluster
+- Pack Schema Routing Outcomes
+- app_build cluster
+- legal_pages_test cluster
+- golden cluster
+- Manifest Schema Pack Items
+- gubs_theme cluster
+- check_release_permissions cluster
+- Pack Schema Asset Fields
+- Pack Schema Asset Kinds
+- Telemetry Schema Cohort Fields
+- Telemetry Schema Metric Keys
+- endpoint_config cluster
+- assistant_lifecycle cluster
+- manifest_signing cluster
+- release_permissions_test cluster
+- schema-conformance.test cluster
+- publishing cluster
+- Manifest Schema Signature Fields
+- Pack Schema Service Documents
+- app_paths cluster
+- UI Metrics Constants
+- Manifest Schema Required Fields
+- imagem-docker.test cluster
+- sqlite_native cluster
+- red_flag_gate cluster
+- gen_launcher_icon cluster
+- Telemetry Schema Bucket Fields
+- design cluster
+- Manifest Schema Signature
+- Telemetry Schema Root
+- Telemetry Schema Metrics
+- Telemetry Schema Cohort
+- publish-model.test cluster
+- SLM Model Catalog
+- gen_about_logos cluster
+- Manifest Schema Root
+- check-model-endpoint cluster
+- publish-model cluster
+- generate-placeholders cluster
+- CMS Governance Tables
+- Telemetry Schema Required Fields
+- SLM Benchmark & ADR-003
+- brainstorm cluster
+- about_logo_prism cluster
+- metric_key cluster
+- Manifest Schema Min App Build
+- MainActivity cluster
+- terms cluster
+- README cluster
+- build_apk cluster
+- fetch_model cluster
+- main cluster
+- CHANGELOG cluster
+- CMakeLists cluster
+- analysis_options cluster
+- Flutter App README
+- Asset Table Reference A
+- Asset Table Reference B
+- index cluster
+- Venue Table Reference
+- Venue Concept
 
 ## God Nodes (most connected - your core abstractions)
 1. `Seed Asset Placeholder SVG Convention` - 47 edges
-2. `createDb()` - 38 edges
-3. `CLAUDE.md (guia do repositorio)` - 32 edges
-4. `Epica: indice das issues do levantamento (#29)` - 31 edges
-5. `Plano: levantamento do estado do projeto` - 31 edges
-6. ``admin_user`` - 27 edges
-7. `recordAudit()` - 24 edges
-8. `scripts` - 21 edges
-9. `definitions` - 19 edges
-10. `processar()` - 19 edges
+2. `createDb()` - 39 edges
+3. `Plano de levantamento do estado do projeto (2026-10-28)` - 34 edges
+4. ``admin_user`` - 32 edges
+5. `Especificacao Tecnica de Engenharia` - 25 edges
+6. `freshApp()` - 24 edges
+7. `pedido()` - 24 edges
+8. `scripts` - 24 edges
+9. `processar()` - 23 edges
+10. `recordAudit()` - 23 edges
 
 ## Surprising Connections (you probably didn't know these)
-- `Tabela de invariantes INV-1/2/3-4/8` --semantically_similar_to--> `Red flag => EMERGENCY (INV-1)`  [INFERRED] [semantically similar]
-  README.md → CLAUDE.md
-- `Job interop (assina e verifica agora)` --semantically_similar_to--> `Fixtures do sync assinadas pelo packer real`  [INFERRED] [semantically similar]
-  .github/workflows/app.yml → app/test/fixtures/sync/README.md
-- `golden_clinical_test.dart (suite golden no app)` --shares_data_with--> `Suite golden clinica (24 casos)`  [INFERRED]
-  .github/workflows/app.yml → seed/golden/clinical_cases.yaml
-- `Portoes do pacote (pack:check)` --references--> `Suite golden clinica (24 casos)`  [INFERRED]
-  .github/workflows/contract.yml → seed/golden/clinical_cases.yaml
+- `substituir()` --references--> `PUT traducao com If-Match / If-None-Match (428/409)`  [INFERRED]
+  cms/web/src/api/api.ts → docs/superpowers/plans/2026-11-20-traducao-travamento-issue-16.md
+- `LGPD-RF02 Base legal e consentimento (estudo e operadores CMS)` --conceptually_related_to--> `ADR-010 Lancamento e estudo de impacto separados`  [INFERRED]
+  spec/lgpd.md → docs/aprovacoes.md
+- `Usuarios-alvo (rurais, imigrantes, baixo letramento)` --conceptually_related_to--> `ADR-005 Enquadramento institucional`  [INFERRED]
+  spec/brainstorm.md → docs/superpowers/plans/2026-11-02-realinhamento-institucional-implantacao.md
+- `Fluxo do SLM (icon tokens -> sorted prompt -> validated outcome id)` --semantically_similar_to--> `severity_level scale belongs to the pack (severityFor)`  [INFERRED] [semantically similar]
+  log.md → CLAUDE.md
 - `signatureIsValid()` --calls--> `canonicalPayload()`  [EXTRACTED]
   packer/test/packer.test.ts → contract/src/manifest.ts
 
@@ -240,797 +243,812 @@
 - None detected.
 
 ## Hyperedges (group relationships)
-- **Tabela unica de regras consumida por gate, RuleOnly e avaliador TS** — spec_arquitetura_routing_rule, spec_arquitetura_red_flag_gate, spec_arquitetura_rule_only_engine, spec_arquitetura_contract_rules, spec_arquitetura_validate_golden [EXTRACTED 1.00]
-- **Pipeline de publicacao: dual review -> job -> assinatura -> manifest** — spec_arquitetura_pack_release, spec_arquitetura_approval, spec_arquitetura_packer_worker, spec_arquitetura_signing_key, spec_arquitetura_manifest_json, spec_arquitetura_ed25519_signature [EXTRACTED 1.00]
-- **Estrutura como dado percorrida por teste** — spec_arquitetura_sync_fsm, spec_arquitetura_triage_fsm, spec_arquitetura_app_routes, spec_arquitetura_crud_registry, spec_arquitetura_append_only_tables [INFERRED 0.85]
-- **Hierarquia documental governada pelo PRD** — spec_prd, spec_espec, spec_stack, spec_lgpd, spec_brainstorm, spec_design [EXTRACTED 1.00]
-- **Triagem segura com degradação (gate → SLM → regras)** — spec_espec_rf_04_gate_red_flags, spec_espec_rf_05_inferencia_slm, spec_espec_rf_12_degradacao_graciosa, spec_stack_rule_only_engine, spec_espec_inv_1_red_flag_emergency, spec_espec_rf_15_selo_procedencia [INFERRED 0.85]
-- **Cadeia de confiança do content pack** — spec_espec_fsm_b_ciclo_pack, spec_espec_rf_11_verificacao_swap_atomico, spec_espec_inv_3_assinatura_ed25519, spec_espec_inv_6_schema_version, spec_espec_inv_7_versao_monotonica [INFERRED 0.85]
-- **Endurecimento do manifest de release (permissoes, backup, CI)** — docs_superpowers_issues_2026_10_28_p0_1, docs_superpowers_issues_2026_10_28_p1_3, docs_superpowers_issues_2026_10_28_p2_1, docs_superpowers_issues_2026_10_28_p3_3, docs_superpowers_issues_2026_10_28_p0_1_manifest_mesclado_release [EXTRACTED 1.00]
-- **Governanca LGPD documental com responsavel fora da equipe** — docs_superpowers_issues_2026_10_28_p1_9, docs_superpowers_issues_2026_10_28_p1_10, docs_superpowers_issues_2026_10_28_p2_8, docs_superpowers_issues_2026_10_28_p2_11 [EXTRACTED 1.00]
-- **Superficie de rede do app: allowlist, modelo self-host e backup** — docs_superpowers_issues_2026_10_28_p1_1, docs_superpowers_issues_2026_10_28_p1_2, docs_superpowers_issues_2026_10_28_p1_3, docs_superpowers_issues_2026_10_28_p1_2_endpoint_allowlist [INFERRED 0.85]
-- **Cadeia de confianca do pack assinado** — contract_keys_readme, infra_compose_packer, _github_workflows_app_interop, app_test_fixtures_sync_readme, claude_inv_signed_content [INFERRED 0.85]
-- **Topologia do compose como garantia de seguranca** — infra_compose_cms, infra_compose_packer, infra_compose_edge, claude_private_key_isolation [EXTRACTED 1.00]
-- **Suite golden como portao em dois CIs** — seed_golden_clinical_cases, _github_workflows_app_golden_clinical_test, _github_workflows_contract_pack_check, claude_dnf_evaluator_shared [INFERRED 0.85]
-- **UBS care flow steps (reception, triage, consult, pharmacy)** — seed_assets_icon_card_flow_image, seed_assets_icon_step_reception_image, seed_assets_icon_step_triage_image, seed_assets_icon_step_consult_image, seed_assets_icon_step_pharmacy_image [INFERRED 0.85]
-- **Documents required at the UBS (SUS card, ID, proof of address)** — seed_assets_icon_card_docs_image, seed_assets_icon_doc_sus_image, seed_assets_icon_doc_id_image, seed_assets_icon_doc_address_image, seed_assets_img_doc_sus_image, seed_assets_img_doc_id_image, seed_assets_img_doc_address_image [INFERRED 0.85]
-- **Care venues for triage routing (UBS, UPA, hospital)** — seed_assets_icon_ubs_image, seed_assets_icon_upa_image, seed_assets_icon_hospital_image [INFERRED 0.85]
-- **Android adaptive launcher icon set generated from icone_app.svg** — app_android_app_src_main_res_mipmap_xxxhdpi_ic_launcher_image, app_android_app_src_main_res_mipmap_xxxhdpi_ic_launcher_foreground_image, app_android_app_src_main_res_mipmap_xxxhdpi_ic_launcher_monochrome_image, app_tool_icon_icone_app_image [INFERRED 0.95]
+- **ADRs do realinhamento institucional revisados pelo ADR-010** — spec_stack_adr_005, spec_stack_adr_004, spec_stack_adr_006, spec_stack_adr_007, spec_stack_adr_008, spec_stack_adr_009, spec_stack_adr_010 [EXTRACTED 1.00]
+- **CI workflows** — github_workflows_app_release, github_workflows_app, github_workflows_contract, github_workflows_pages [EXTRACTED 1.00]
+- **Compose production topology (db, storage, cms, packer, edge)** — infra_compose_db, infra_compose_storage, infra_compose_cms, infra_compose_packer, infra_compose_edge [EXTRACTED 1.00]
+- **ADRs de release e implantacao** — spec_stack_adr_006, spec_stack_adr_007, spec_stack_adr_009, spec_implantacao_versionamento, spec_implantacao_vps_plano_controle, spec_implantacao_assinatura_custodia [EXTRACTED 1.00]
+- **Guardas de build do release (permissões, URLs, revisão golden)** — docs_superpowers_plans_2026_10_28_p0_1_internet_release_closed_permission_list, docs_superpowers_plans_2026_10_29_p45_pack_manifest_url_model_url_check, docs_superpowers_plans_2026_10_28_p0_2_golden_revisor_bloqueante_golden_review_gate [INFERRED 0.75]
 - **Institutional logos on the About screen (SVG sources rasterized to PNG)** — app_assets_branding_about_logo_prism_image, app_assets_branding_about_telessaude_ufrr_image, app_tool_icon_about_logo_prism_image, app_tool_icon_about_telessaude_ufrr_image [INFERRED 0.85]
+- **Care venues for triage routing (UBS, UPA, hospital)** — seed_assets_icon_ubs_image, seed_assets_icon_upa_image, seed_assets_icon_hospital_image [INFERRED 0.85]
+- **Gemma redistribution compliance bundle (notice + ToU + prohibited use + app terms)** — app_assets_legal_gemma_notice, app_assets_legal_gemma_terms_en, app_assets_legal_gemma_prohibited_use_en, app_assets_legal_termos_pt_modelo_gemma, app_assets_legal_gemma_terms_en_section_3_1_distribution [INFERRED 0.85]
+- **Golden suite clinical review gate** — seed_golden_clinical_cases, seed_golden_atestados, docs_revisao_golden, github_workflows_contract_pack, docs_operacao_portao_vermelho [INFERRED 0.85]
+- **Portao de revisao clinica golden** — docs_superpowers_issues_2026_10_28_p0_2_golden_gate_blocking, docs_superpowers_issues_2026_10_28_p0_2_reviewed_by_structured, cms_golden_case_review_reviewed_hash, cms_golden_case_review_revocation, cms_golden_case_deactivated_at, seed_golden_atestados [INFERRED 0.85]
+- **Issues de governanca LGPD dependentes do encarregado/controlador** — docs_superpowers_issues_2026_10_28_p1_9_encarregado_canal_titular, docs_superpowers_issues_2026_10_28_p1_10_inventario_operadores_dpa, docs_superpowers_issues_2026_10_28_p2_8_retencao_expurgo, spec_f_11_controlador_lgpd [INFERRED 0.85]
+- **Caminho de download do modelo SLM (ADR-003/004)** — offline_only_runtime_adr_003, docs_superpowers_plans_2026_10_29_p1_1_gemma_storage_proprio_model_url_define, docs_superpowers_plans_2026_10_28_issue_31_escritor_unico_parcial_resumabledownloader, docs_superpowers_plans_2026_10_29_p45_pack_manifest_url_endpoint_config, docs_superpowers_plans_2026_10_28_p0_1_internet_release_closed_permission_list [INFERRED 0.85]
+- **Cadeia de confianca do content pack** — spec_espec_fsm_b_ciclo_pack, spec_espec_swap_atomico, spec_arquitetura_manifest_json, spec_arquitetura_content_db, spec_espec_inv_3, spec_espec_inv_7, spec_implantacao_assinatura_pack_sem_vps [INFERRED 0.85]
+- **Superficie de rede do app: allowlist, modelo self-host e backup** — docs_superpowers_issues_2026_10_28_p1_1, docs_superpowers_issues_2026_10_28_p1_2, docs_superpowers_issues_2026_10_28_p1_3, docs_superpowers_issues_2026_10_28_p1_2_endpoint_allowlist [INFERRED 0.85]
+- **Documents required at the UBS (SUS card, ID, proof of address)** — seed_assets_icon_card_docs_image, seed_assets_icon_doc_sus_image, seed_assets_icon_doc_id_image, seed_assets_icon_doc_address_image, seed_assets_img_doc_sus_image, seed_assets_img_doc_id_image, seed_assets_img_doc_address_image [INFERRED 0.85]
+- **Cadeia de confianca do pack assinado** — contract_keys_readme, infra_compose_packer, github_workflows_app_interop, app_test_fixtures_sync_readme [INFERRED 0.85]
+- **Cadeia de seguranca da triagem** — spec_espec_red_flag_gate, spec_espec_rule_only_engine, spec_espec_degradacao_em_escada, spec_espec_inv_1, spec_espec_inv_2, spec_espec_fsm_a_triagem [INFERRED 0.85]
+- **UBS care flow steps (reception, triage, consult, pharmacy)** — seed_assets_icon_card_flow_image, seed_assets_icon_step_reception_image, seed_assets_icon_step_triage_image, seed_assets_icon_step_consult_image, seed_assets_icon_step_pharmacy_image [INFERRED 0.85]
+- **Android adaptive launcher icon set generated from icone_app.svg** — app_android_app_src_main_res_mipmap_xxxhdpi_ic_launcher_image, app_android_app_src_main_res_mipmap_xxxhdpi_ic_launcher_foreground_image, app_android_app_src_main_res_mipmap_xxxhdpi_ic_launcher_monochrome_image, app_tool_icon_icone_app_image [INFERRED 0.95]
+- **Four versioned legal documents gated by termsVersion** — app_assets_legal_termos_pt, app_assets_legal_termos_es, app_assets_legal_privacidade_pt, app_assets_legal_privacidade_es [INFERRED 0.95]
 
-## Communities (218 total, 13 thin omitted)
+## Communities (223 total, 14 thin omitted)
 
-### Community 0 - "Manual de operação e issues"
-Cohesion: 0.06
-Nodes (71): Guia UBS - Operacao do plano de controle, Registrar chave de assinatura (signing_key), Ciclo de uma release, doc-operacao.test.ts, Tres metades do dual review, Semear suite golden (cms:import-golden), Runbook: job travou em building, Runbook: portao vermelho volta para approved (+63 more)
+### Community 0 - "App UI Screen Tests"
+Cohesion: 0.04
+Nodes (72): brightness, extraOverrides, harness, locale, routedHarness, router, textScale, gubsTabCount (+64 more)
 
-### Community 1 - "Superfície LGPD do user.db"
-Cohesion: 0.06
-Nodes (43): _, @DriftDatabase, UserDatabase, allowedUserDataColumns, allowedUserDataTables, db, main, _databaseOnV1 (+35 more)
+### Community 1 - "UI Contrast & Provenance Tests"
+Cohesion: 0.04
+Nodes (59): _emergencyGate, _emergencySuggestion, main, _routineGate, _routineSuggestion, main, _resultado, button (+51 more)
 
-### Community 2 - "Ícones placeholder do seed"
+### Community 2 - "CMS Test Support & Approval"
+Cohesion: 0.11
+Nodes (33): CONTENT_ENTITIES, novaRelease(), SHA_DO_SVG, aceitar(), bloqueado(), ler(), FORA_DO_MANUAL, MANUAL (+25 more)
+
+### Community 3 - "Documents & Venues Screen"
+Cohesion: 0.07
+Nodes (44): RequiredDocument, resultCardsProvider, document, _DocumentCard, selected, services, build, EmergencyScreen (+36 more)
+
+### Community 4 - "Sync Service Swap"
+Cohesion: 0.04
+Nodes (47): SyncState, appBuild, _attemptSwap, body, circuitOpen, _client, close, committed (+39 more)
+
+### Community 5 - "Core Invariants (CLAUDE/log)"
+Cohesion: 0.05
+Nodes (47): CLAUDE.md project guidance, Offline-only runtime (exactly two network calls), Packer service without ports holds Ed25519 private key, Red flag => EMERGENCY (gate before LLM, max severity), severity_level scale belongs to the pack (severityFor), Ed25519 signed pack + dual clinical review (INV-4), Zero personal data of end user (INV-2), Estagio packer no cms/Dockerfile (+39 more)
+
+### Community 6 - "Seed Icon Assets"
 Cohesion: 0.07
 Nodes (48): Icon: Arm (placeholder), Icon: Back (placeholder), Icon: Belly (placeholder), Icon: Bleeding (placeholder), Icon: Shortness of Breath (placeholder), Icon: Documents Card (placeholder), Icon: Emergency Card (placeholder), Icon: Care Flow Card (placeholder) (+40 more)
 
-### Community 3 - "Testes do CMS e fixtures"
-Cohesion: 0.13
-Nodes (27): CONTENT_ENTITIES, novaRelease(), SHA_DO_SVG, FORA_DO_MANUAL, MANUAL, RAIZ, releaseSubmetida(), erra() (+19 more)
-
-### Community 4 - "Dependências do CMS"
+### Community 7 - "CMS Package Manifest"
 Cohesion: 0.04
-Nodes (45): better-auth, dependencies, better-auth, drizzle-orm, drizzle-zod, @guia-ubs/contract, hono, @hono/node-server (+37 more)
+Nodes (46): better-auth, dependencies, better-auth, drizzle-orm, drizzle-zod, @guia-ubs/contract, hono, @hono/node-server (+38 more)
 
-### Community 5 - "Sessão de triagem"
-Cohesion: 0.04
-Nodes (44): abandon, addToken, _cancelIdleTimer, _clear, confirm, _controller, dispose, _emergencyResult (+36 more)
+### Community 8 - "CMS Initial Migration"
+Cohesion: 0.10
+Nodes (41): `admin_user`, `approval`, `asset`, `audit_entry`, `card`, `card_translation`, `consent_record`, `document` (+33 more)
 
-### Community 6 - "Scripts de admin e golden"
-Cohesion: 0.07
-Nodes (35): client, env, { values }, arquivo, CasoYaml, client, env, REPO_ROOT (+27 more)
+### Community 9 - "user.db & LGPD Surface"
+Cohesion: 0.06
+Nodes (40): , @DriftDatabase, UserDatabase, allowedUserDataColumns, allowedUserDataTables, avisoDePrivacidadeAcompanhaOBanco, db, main (+32 more)
 
-### Community 7 - "Dependências do CMS web"
+### Community 10 - "SLM Inference Bench"
+Cohesion: 0.05
+Nodes (40): _budgetMillis, _contextTokens, _filesDir, _iterations, main, _modelPath, _packPath, _rssBudgetMb (+32 more)
+
+### Community 11 - "App Scope & Theme State"
+Cohesion: 0.05
+Nodes (43): GubsThemeMode, accepted, activeContentProvider, answer, BuildOrigins, contentProvider, contentRevisionProvider, ensureInitialized (+35 more)
+
+### Community 12 - "Triage Session"
+Cohesion: 0.05
+Nodes (43): abandon, addToken, _cancelIdleTimer, _clear, confirm, _controller, dispose, _emergencyResult (+35 more)
+
+### Community 13 - "CMS Web Package Manifest"
 Cohesion: 0.05
 Nodes (43): dependencies, qrcode, react, react-dom, react-router-dom, description, devDependencies, @guia-ubs/cms (+35 more)
 
-### Community 8 - "Fonte de regras do pack"
+### Community 14 - "Spec Architecture & Phases"
+Cohesion: 0.08
+Nodes (44): content.db (device, read-only, assinado), Arquitetura de Implementacao (Blueprint), Fase 0 Fundacao, Fase 1 PoC, Fase 2 App (CAP-01..13), Fase 3 Plano de controle (CAP-14/15), Fase 4 Endurecimento e GA, Contrato de artefato manifest.json (+36 more)
+
+### Community 15 - "Content Repository & Active Pack"
+Cohesion: 0.05
+Nodes (40): close, _db, hasContent, packVersion, reload, _repository, store, _version (+32 more)
+
+### Community 16 - "About & Composition Screens"
 Cohesion: 0.06
-Nodes (38): ContentRepository, loadRuleModel, meta, openPack, outcomes, rules, termsByRule, content (+30 more)
+Nodes (41): aboutLogos, allowed, AppRelease, _AssistantToggle, _BuildDiagnostics, _ClinicalNotice, credit, disable (+33 more)
 
-### Community 9 - "Serviço de sync do pack"
+### Community 17 - "Project Survey Issues & Plans"
+Cohesion: 0.08
+Nodes (42): ADR-005 (sem vínculo com unidades de saúde), P0-1 #1: APK release sem permissao INTERNET, Manifest mesclado de release, android.permission.INTERNET, P1-1 #3: Servir GGUF do storage proprio com termos Gemma, P1-11 #13: Ensaio de 72 h offline e crash-free (RNF-07), Ensaio de 72 h offline (RNF-07), Gemma Terms of Use / Politica de Uso Proibido (+34 more)
+
+### Community 18 - "Model Download & Provisioning Tests"
 Cohesion: 0.05
-Nodes (42): _attemptSwap, body, circuitOpen, _client, close, committed, committedVersion, _cycle (+34 more)
+Nodes (40): ResumableDownloader, artifact, calls, close, connectTimeout, _FakeDownloader, fetch, hash (+32 more)
 
-### Community 10 - "Testes de acessibilidade e contraste"
+### Community 19 - "Preferences Repository"
 Cohesion: 0.05
-Nodes (37): gubsTabCount, main, _tappables, types, button, _buttonBackground, main, paragraph (+29 more)
+Nodes (38): 1, allowMeteredDownload, database, defaults, fontScale, fontScaleSteps, fromStorage, locale (+30 more)
 
-### Community 11 - "Bench de inferência"
-Cohesion: 0.05
-Nodes (37): _budgetMillis, _contextTokens, _filesDir, _iterations, main, _modelPath, _packPath, _rssBudgetMb (+29 more)
-
-### Community 12 - "Tela de documentos"
-Cohesion: 0.07
-Nodes (34): RequiredDocument, document, _DocumentCard, selected, services, accent, background, isLast (+26 more)
-
-### Community 13 - "Escopo e providers do app"
-Cohesion: 0.06
-Nodes (39): GubsThemeMode, SyncService, TriageSnapshot, activeContentProvider, contentProvider, contentRevisionProvider, ensureInitialized, FontScaleController (+31 more)
-
-### Community 14 - "Runner llama em isolate"
+### Community 20 - "Llama Runner"
 Cohesion: 0.05
 Nodes (39): _alive, async, _buffer, _busy, cancel, candidates, _cmdClose, _cmdGenerate (+31 more)
 
-### Community 15 - "Migração inicial do CMS"
-Cohesion: 0.12
-Nodes (36): `admin_user`, `approval`, `asset`, `audit_entry`, `card`, `card_translation`, `consent_record`, `document` (+28 more)
+### Community 21 - "Pack Store"
+Cohesion: 0.05
+Nodes (38): _activeManifestFile, _activeManifestName, ActivePack, activeVersion, clearRetryState, commit, directory, dropUnreferenced (+30 more)
 
-### Community 16 - "Catálogo e provisão do modelo"
+### Community 22 - "Build & Onboarding Tests"
 Cohesion: 0.06
-Nodes (35): activeModel, gemma3_1bQ4, ModelArtifact, allowMeteredNetworks, artifact, blockReason, blocksClinicalScreen, checkPrerequisites (+27 more)
+Nodes (31): main, build, configValido, flutterFalso, main, marcador, tmp, edge (+23 more)
 
-### Community 17 - "Modelos de conteúdo"
+### Community 23 - "Golden Review & Audit Actions"
+Cohesion: 0.09
+Nodes (34): importarGolden(), Plano, RelatorioImportacao, acoesDoCodigo(), arquivosTs(), SRC, ACOES_QUE_NAO_REABREM, ACOES_QUE_REABREM (+26 more)
+
+### Community 24 - "Pack Schema Localized Audio"
+Cohesion: 0.08
+Nodes (39): type, type, properties, type, FlowStepTranslation, properties, additionalProperties, properties (+31 more)
+
+### Community 25 - "Packer CLI & Validation"
+Cohesion: 0.09
+Nodes (32): Atestado, EntradaRegistro, MIN_REVISORES, AmbienteCli, Args, EstadoCli, executarCli(), modoDoComando() (+24 more)
+
+### Community 26 - "Root package.json"
+Cohesion: 0.05
+Nodes (36): description, engines, node, license, name, private, scripts, cms:check (+28 more)
+
+### Community 27 - "content_models cluster"
 Cohesion: 0.06
 Nodes (35): AssetRef, audioRef, body, builtAt, bytes, colorToken, ContentCard, defaultOutcomeId (+27 more)
 
-### Community 18 - "PackStore e pack ativo"
+### Community 28 - "App Bootstrap (main)"
 Cohesion: 0.06
-Nodes (35): _activeManifestFile, _activeManifestName, ActivePack, activeVersion, clearRetryState, commit, directory, dropUnreferenced (+27 more)
+Nodes (35): content, createState, currentNetworkClass, didChangeAppLifecycleState, dispose, main, migrateFromFile, path (+27 more)
 
-### Community 19 - "Paleta GubsColors"
+### Community 29 - "Packer Worker & Release"
+Cohesion: 0.10
+Nodes (33): buildDate(), buildManifest(), chavePublicaDe(), conferirChaveRegistrada(), CONTENT_TYPES, contentTypeFor(), ManifestInput, publish() (+25 more)
+
+### Community 30 - "Sync Service Tests"
+Cohesion: 0.06
+Nodes (34): SyncService, advance, build, clock, cutPackAfterBytes, _devKeys, estadoGravado, etag (+26 more)
+
+### Community 31 - "Gubs Color Tokens"
 Cohesion: 0.06
 Nodes (34): amber, blue, blueSoft, copyWith, dark, focus, forSeverity, green (+26 more)
 
-### Community 20 - "Harness de testes de UI"
+### Community 32 - "Institutional Realignment & ADR-005"
+Cohesion: 0.10
+Nodes (25): Tabela consent_record (append-only), Desativacao definitiva de caso golden por gatilho, golden_case_review.reviewed_hash, Tabela golden_case_review_revocation (append-only), Script cms:publish-legal, Middleware require2fa (2FA obrigatoria), Middleware requireConsent, Golden sem revisor clinico vira bloqueante (+17 more)
+
+### Community 33 - "CMS App Routes & Errors"
+Cohesion: 0.11
+Nodes (29): App, createApp(), Auth, AuthVariables, require2fa(), requireConsent(), requirePermission(), requireSession() (+21 more)
+
+### Community 34 - "Pack Schema JSON"
 Cohesion: 0.07
-Nodes (31): brightness, extraOverrides, harness, locale, routedHarness, router, textScale, main (+23 more)
+Nodes (35): properties, enum, type, Service, Venue, maximum, minimum, type (+27 more)
 
-### Community 21 - "Configuração do Better Auth"
-Cohesion: 0.13
-Nodes (27): AuthOptions, createAuth(), MIN_PASSWORD_LENGTH, SESSION_MAX_AGE_SECONDS, hashPassword(), PARAMETROS, verifyPassword(), AdminRole (+19 more)
-
-### Community 22 - "Pack schema: Card"
-Cohesion: 0.07
-Nodes (34): additionalProperties, properties, type, enum, type, Card, Document, Service (+26 more)
-
-### Community 23 - "package.json raiz"
+### Community 35 - "Model Catalog"
 Cohesion: 0.06
-Nodes (33): description, engines, node, license, name, private, scripts, cms:check (+25 more)
+Nodes (33): allowMeteredNetworks, _alwaysSupported, artifact, blockReason, blocksClinicalScreen, checkPrerequisites, continueWithoutModel, copyWith (+25 more)
 
-### Community 24 - "Manifest do pack (Dart)"
+### Community 36 - "Resumable Downloader"
+Cohesion: 0.06
+Nodes (33): bytes, bytesSoFar, _client, close, connectTimeout, _diskLength, _download, DownloadCompleted (+25 more)
+
+### Community 37 - "Resumable Downloader Tests"
+Cohesion: 0.06
+Nodes (33): blockDelay, bytesServed, cutAfterBytes, cutFirstRequestOnly, dest, dl, downloader, _FakeOrigin (+25 more)
+
+### Community 38 - "release_version cluster"
+Cohesion: 0.07
+Nodes (31): applicationId br.com.prismrr.guiasaude, l10n.yaml (ARB pt template, classe L), Guarda minAppBuild do pack, app pubspec.yaml (Flutter dependencies), checkRelease, code, esperado, i (+23 more)
+
+### Community 39 - "Onboarding & Model Provisioning"
+Cohesion: 0.06
+Nodes (32): SetupState, _askImport, _Blocked, _body, build, busy, _Centered, _confirmingImport (+24 more)
+
+### Community 40 - "Pack Manifest Parsing"
 Cohesion: 0.06
 Nodes (32): _artifact, ArtifactRef, assets, assetsRaw, bytes, canonicalPayload, isSchemaSupported, jsonEncode (+24 more)
 
-### Community 25 - "Providers de conteúdo"
-Cohesion: 0.08
-Nodes (32): cardById, cardsOfKind, content, documentsFor, documentsProvider, flowsProvider, infoCardProvider, lang (+24 more)
+### Community 41 - "app_routes cluster"
+Cohesion: 0.06
+Nodes (31): about, depth, documents, emergency, flow, gemmaDocuments, GubsRouteSpec, GubsTab (+23 more)
 
-### Community 26 - "Serviço de publicação"
-Cohesion: 0.14
-Nodes (27): RULE_STATUSES, approval, APPROVAL_DECISIONS, goldenCase, goldenRun, packRelease, RELEASE_STATUSES, signingKey (+19 more)
+### Community 42 - "Listen Button (TTS)"
+Cohesion: 0.07
+Nodes (30): color, HomeScreen, icon, id, label, left, onTap, right (+22 more)
 
-### Community 27 - "Codegen manifest e telemetria"
+### Community 43 - "How-To Screen"
+Cohesion: 0.06
+Nodes (32): _b1, _b2, _b3, _b4, _b5, build, createState, _current (+24 more)
+
+### Community 44 - "Contract Manifest & Telemetry"
 Cohesion: 0.12
 Nodes (24): telemetryBatch, definitions, ROOT, sortKeys(), writeJson(), PACK_SCHEMA_VERSION, artifactRefSchema, canonicalPayload() (+16 more)
 
-### Community 28 - "Ciclo de vida do main"
-Cohesion: 0.06
-Nodes (31): content, createState, currentNetworkClass, didChangeAppLifecycleState, main, migrateFromFile, path, picked (+23 more)
+### Community 45 - "Content Providers"
+Cohesion: 0.08
+Nodes (31): cardById, cardsOfKind, content, documentsFor, documentsProvider, flowsProvider, infoCardProvider, lang (+23 more)
 
-### Community 29 - "Testes do sync service"
-Cohesion: 0.06
-Nodes (31): advance, build, clock, cutPackAfterBytes, _devKeys, etag, _fixture, _handle (+23 more)
+### Community 46 - "Gemma Legal Notices"
+Cohesion: 0.09
+Nodes (31): Gemma Notice (gemma_notice.txt), gemma-3-1b-it-Q4_K_M.gguf model file, Notice of modification: gemma-3-1b-it-Q4_K_M.gguf (ggml-org quantization, SHA-256 pinned), Gemma Prohibited Use Policy (en), Politica de Uso Prohibido del Gemma (es, cortesia), Politica de Uso Proibido do Gemma (pt, cortesia), Gemma Terms of Use (en), Gemma ToU 3.1 Distribution and Redistribution (+23 more)
 
-### Community 30 - "Armazenamento de idioma"
-Cohesion: 0.07
-Nodes (28): code, file, FileLocaleStore, fromCode, _locale, LocaleStore, MemoryLocaleStore, read (+20 more)
-
-### Community 31 - "Testes do downloader de modelo"
-Cohesion: 0.07
-Nodes (29): ResumableDownloader, artifact, calls, close, connectTimeout, _FakeDownloader, fetch, hash (+21 more)
-
-### Community 32 - "Procedência e tela de resultado"
+### Community 47 - "Guidance Provenance Badge"
 Cohesion: 0.07
 Nodes (28): GuidanceProvenance, provenanceFor, announcement, body, createState, _EmergencyCall, _FallibilityNote, iconRef (+20 more)
 
-### Community 33 - "Tela de documentos legais"
-Cohesion: 0.09
-Nodes (29): contentLanguageProvider, _Block, build, _Documents, _DraftWarning, legalDocumentsProvider, LegalDocumentsScreen, message (+21 more)
+### Community 48 - "rule_only_engine_test cluster"
+Cohesion: 0.08
+Nodes (27): RuleModel, main, _model, _seedLike, db, engine, main, model (+19 more)
 
-### Community 34 - "Binário de asset no CMS"
-Cohesion: 0.14
-Nodes (27): ASSINATURAS, caminhoPublicado(), entregarBinario(), EXTENSOES, Linha, receberBinario(), Recusa, validarSvg() (+19 more)
+### Community 49 - "Triage Controller"
+Cohesion: 0.06
+Nodes (30): TriageSession, TriageSnapshot, begin, cardForOutcome, confirm, content, dispose, finish (+22 more)
 
-### Community 35 - "Onboarding e provisão"
+### Community 50 - "approval-workflow cluster"
+Cohesion: 0.19
+Nodes (27): AdminRole, createDb(), packRelease, atorDaSessao(), novaRelease, releaseRoutes(), responder(), alteracao (+19 more)
+
+### Community 51 - "Manifest Verification Tests"
 Cohesion: 0.07
-Nodes (29): ModelProvisioning, SetupState, _Blocked, _body, build, busy, _Centered, _Consent (+21 more)
+Nodes (26): ActiveContent, devPackSigningKeyK1, _k1, _k2, packSigningKeys, PackStore, active, _devKeys (+18 more)
 
-### Community 36 - "Controlador de triagem"
+### Community 52 - "llama_bindings cluster"
 Cohesion: 0.07
-Nodes (29): TriageSession, begin, cardForOutcome, confirm, content, dispose, finish, id (+21 more)
+Nodes (28): _abiVersion, _AbiVersionC, _AbiVersionDart, _close, _CloseC, _CloseDart, code, expectedAbiVersion (+20 more)
 
-### Community 37 - "Testes de severidade"
-Cohesion: 0.07
-Nodes (27): _emergencyGate, _emergencySuggestion, main, _routineGate, _routineSuggestion, main, _resultado, available (+19 more)
+### Community 53 - "Binary Asset Validation"
+Cohesion: 0.16
+Nodes (25): ASSINATURAS, caminhoPublicado(), entregarBinario(), EXTENSOES, Linha, receberBinario(), Recusa, validarSvg() (+17 more)
 
-### Community 38 - "FSM-B de sync"
+### Community 54 - "CMS Content Registry"
+Cohesion: 0.21
+Nodes (23): AUTHORING_FIELDS, Binario, Traducao, EntradaDeConteudo, SemAutoria, asset, card, cardTranslation (+15 more)
+
+### Community 55 - "build-pack cluster"
 Cohesion: 0.13
-Nodes (28): @immutable, actions, backoffElapsed, circuitClosed, CommitFinished, DownloadComplete, DownloadWindowClosed, HashChecked (+20 more)
+Nodes (24): carregarModelo(), comProposta(), ModeloDeRegras, MudancaDeCaso, simularRegra(), desfechoPadrao(), evaluate(), Outcome (+16 more)
 
-### Community 39 - "Tela de idioma"
-Cohesion: 0.07
-Nodes (27): build, label, _LanguageButton, locale, onPressed, child, _ChoiceButton, _Choices (+19 more)
+### Community 56 - "conteudo cluster"
+Cohesion: 0.15
+Nodes (22): CAMPOS, PUT traducao com If-Match / If-None-Match (428/409), ler(), substituir(), versaoDoEtag(), caminhoDaLinha(), formularioTravado(), paraEnvio() (+14 more)
 
-### Community 40 - "Tela Como usar"
-Cohesion: 0.07
-Nodes (28): _b1, _b2, _b3, _b4, _b5, build, createState, _current (+20 more)
+### Community 57 - "sync_fsm cluster"
+Cohesion: 0.13
+Nodes (27): @immutable, actions, appBuildSupported, backoffElapsed, circuitClosed, CommitFinished, DownloadComplete, DownloadWindowClosed (+19 more)
 
-### Community 41 - "Dispatcher de background"
+### Community 58 - "Language Screen"
 Cohesion: 0.08
-Nodes (25): @pragma, gubsCallbackDispatcher, initBackgroundSync, cancelModelSync, _constraintsFrom, frequency, policy, runModelSyncTask (+17 more)
+Nodes (25): build, label, _LanguageButton, locale, onPressed, child, _ChoiceButton, _Choices (+17 more)
 
-### Community 42 - "Repositório de preferências"
-Cohesion: 0.07
-Nodes (27): 1, allowMeteredDownload, database, defaults, fontScale, fontScaleSteps, fromStorage, locale (+19 more)
-
-### Community 43 - "Bindings FFI do shim llama"
-Cohesion: 0.07
-Nodes (27): _abiVersion, _AbiVersionC, _AbiVersionDart, _close, _CloseC, _CloseDart, code, expectedAbiVersion (+19 more)
-
-### Community 44 - "Registro de conteúdo do CRUD"
-Cohesion: 0.22
-Nodes (22): Binario, Traducao, EntradaDeConteudo, SemAutoria, asset, card, cardTranslation, document (+14 more)
-
-### Community 45 - "Mapa de rotas"
-Cohesion: 0.07
-Nodes (26): about, depth, documents, emergency, flow, GubsRouteSpec, GubsTab, home (+18 more)
-
-### Community 46 - "Pack schema: anyOf"
-Cohesion: 0.10
-Nodes (27): anyOf, anyOf, properties, properties, properties, anyOf, type, enum (+19 more)
-
-### Community 47 - "Extração do packer"
+### Community 59 - "middleware cluster"
 Cohesion: 0.14
-Nodes (23): ExtracaoOptions, extrairConteudo(), lerGoldenDoBanco(), literal(), Projecao, PROJECOES, chavePublicaDe(), conferirChaveRegistrada() (+15 more)
+Nodes (22): BASE_DELAY_SECONDS, clearFailures(), FREE_ATTEMPTS, isLocked(), lockoutDelaySeconds(), LockoutState, MAX_DELAY_SECONDS, readLockout() (+14 more)
 
-### Community 48 - "Verificador de manifest"
-Cohesion: 0.09
-Nodes (24): _decodeHex, detail, keys, manifest, ManifestAccepted, ManifestOutcome, ManifestRejected, ManifestRejection (+16 more)
-
-### Community 49 - "Agendador de sync do modelo"
-Cohesion: 0.08
-Nodes (23): backoff, modelSyncTaskName, requiresBatteryNotLow, requiresUnmetered, shouldAttemptDownload, true, withMeteredOverride, backoff (+15 more)
-
-### Community 50 - "Tela inicial"
-Cohesion: 0.08
-Nodes (24): build, color, HomeScreen, icon, id, label, left, onTap (+16 more)
-
-### Community 51 - "App Hono e 2FA"
-Cohesion: 0.17
-Nodes (21): App, createApp(), Auth, AuthVariables, require2fa(), requirePermission(), requireSession(), ClasseDeViolacao (+13 more)
-
-### Community 52 - "App React e sessão"
+### Community 60 - "telas.test cluster"
 Cohesion: 0.12
-Nodes (17): Permission, aoExigirSegundoFator(), aoPerderSessao(), App(), Barra(), useAvisosDeSessao(), dispensaSessao(), navegacaoPara() (+9 more)
+Nodes (18): aoExigirConsentimento(), aoExigirSegundoFator(), aoPerderSessao(), App(), Barra(), useAvisosDeSessao(), dispensaSessao(), navegacaoPara() (+10 more)
 
-### Community 53 - "Pack schema: SymptomToken"
+### Community 61 - "entrada cluster"
+Cohesion: 0.15
+Nodes (23): sondar(), tentar(), conferirCodigo(), CREDENCIAL_INVALIDA, entrar(), EstadoDaEntrada, estadoDaSessao(), mensagemDeTrava() (+15 more)
+
+### Community 62 - "Pack Schema Translations"
 Cohesion: 0.11
-Nodes (26): required, required, SymptomToken, required, required, bytes, ref, sha256 (+18 more)
+Nodes (27): additionalProperties, required, type, CardTranslation, DocumentTranslation, TokenTranslation, additionalProperties, required (+19 more)
 
-### Community 54 - "Pack schema: traduções"
-Cohesion: 0.11
-Nodes (26): additionalProperties, required, type, CardTranslation, FlowStepTranslation, ServiceTranslation, required, additionalProperties (+18 more)
+### Community 63 - "static_content_test cluster"
+Cohesion: 0.09
+Nodes (23): ContentRepository, content, db, main, tmp, content, db, main (+15 more)
 
-### Community 55 - "Dependências do packer"
+### Community 64 - "app_scope cluster"
+Cohesion: 0.15
+Nodes (26): build, _GuiaUbsAppState, initState, assistantAllowedProvider, flutterLocaleProvider, fontScaleProvider, localeControllerProvider, meteredDownloadProvider (+18 more)
+
+### Community 65 - "destination_lock cluster"
+Cohesion: 0.08
+Nodes (25): acquire, _beat, confirmHeld, _content, _describeOwner, DestinationLock, _file, fileFor (+17 more)
+
+### Community 66 - "gemma_documents_screen cluster"
+Cohesion: 0.10
+Nodes (24): contentLanguageProvider, build, gemmaDocumentsProvider, GemmaDocumentsScreen, message, _NoticeBox, onBack, text (+16 more)
+
+### Community 67 - "Packer Package Manifest"
 Cohesion: 0.08
 Nodes (25): dependencies, @guia-ubs/contract, @libsql/client, yaml, description, devDependencies, @guia-ubs/cms, tsx (+17 more)
 
-### Community 56 - "Trava progressiva de login"
-Cohesion: 0.16
-Nodes (20): BASE_DELAY_SECONDS, clearFailures(), FREE_ATTEMPTS, isLocked(), lockoutDelaySeconds(), LockoutState, MAX_DELAY_SECONDS, readLockout() (+12 more)
-
-### Community 57 - "Pack schema: PackMeta"
-Cohesion: 0.08
-Nodes (25): type, type, PackMeta, packVersion, schemaVersion, anyOf, additionalProperties, properties (+17 more)
-
-### Community 58 - "Pack schema: FlowStep e Outcome"
+### Community 68 - "model_downloader cluster"
 Cohesion: 0.09
-Nodes (25): type, FlowStep, RoutingOutcome, additionalProperties, properties, type, enum, cardId (+17 more)
+Nodes (24): artifact, bytesSoFar, close, destination, detail, _downloader, ensureAvailable, file (+16 more)
 
-### Community 59 - "Dependências do contract"
+### Community 69 - "Contract Package Manifest"
 Cohesion: 0.08
 Nodes (24): dependencies, drizzle-orm, drizzle-zod, zod, description, devDependencies, drizzle-kit, tsx (+16 more)
 
-### Community 60 - "Downloader do modelo"
+### Community 70 - "model_background_sync cluster"
 Cohesion: 0.09
-Nodes (23): artifact, bytesSoFar, close, destination, detail, _downloader, ensureAvailable, file (+15 more)
+Nodes (22): @pragma, gubsCallbackDispatcher, initBackgroundSync, cancelModelSync, _constraintsFrom, dir, downloader, frequency (+14 more)
 
-### Community 61 - "FSM-A de triagem"
+### Community 71 - "triage_fsm cluster"
 Cohesion: 0.12
 Nodes (23): AbandonSession, actions, AddToken, atCapacity, Confirm, engineAvailable, GateDone, GateFailed (+15 more)
 
-### Community 62 - "Roteador go_router"
+### Community 72 - "app_router cluster"
 Cohesion: 0.08
 Nodes (23): buildGubsRouter, gubsRoutes, initialLocation, looseRoutes, refreshListenable, shellRoutes, state, content/documents_screen.dart (+15 more)
 
-### Community 63 - "Testes de locale store"
-Cohesion: 0.09
-Nodes (21): main, prefsFile, read, tmp, write, dispose, ensureInitialized, isAvailable (+13 more)
+### Community 73 - "conteudo-regras.test cluster"
+Cohesion: 0.11
+Nodes (16): Permission, Falha, Lido, Operador, Rota, Contexto, Sessao, EDITOR (+8 more)
 
-### Community 64 - "tsconfig do CMS web"
+### Community 74 - "CMS Web API Client"
+Cohesion: 0.16
+Nodes (19): acionar(), bruto(), buscar(), classificar(), conferir(), criar(), gravar(), Opcoes (+11 more)
+
+### Community 75 - "tsconfig cluster"
 Cohesion: 0.08
 Nodes (23): compilerOptions, esModuleInterop, jsx, lib, module, moduleResolution, noEmit, noUncheckedIndexedAccess (+15 more)
 
-### Community 65 - "RuleOnlyEngine"
+### Community 76 - "Pack Schema Definitions"
+Cohesion: 0.08
+Nodes (23): additionalProperties, required, type, additionalProperties, type, definitions, Asset, Card (+15 more)
+
+### Community 77 - "user_database cluster"
+Cohesion: 0.09
+Nodes (22): allowMeteredDownload, fontScale, id, localeCode, migration, Preferences, primaryKey, readPreferences (+14 more)
+
+### Community 78 - "Locale Store"
+Cohesion: 0.10
+Nodes (20): AppLocale, code, file, FileLocaleStore, fromCode, _locale, LocaleStore, MemoryLocaleStore (+12 more)
+
+### Community 79 - "triage_engine cluster"
 Cohesion: 0.10
 Nodes (20): decide, dispose, id, infer, isAvailable, _model, timeout, dispose (+12 more)
 
-### Community 66 - "Cor e ícone por token"
-Cohesion: 0.10
-Nodes (19): colorsForToken, isEmergencyToken, iconForRef, iconForToken, _icons, unknownIcon, build, disabled (+11 more)
+### Community 80 - "legal_pages cluster"
+Cohesion: 0.09
+Nodes (21): b, buildLegalSite, charset, _css, emLista, _head, htmlEscape, i (+13 more)
 
-### Community 67 - "Testes do shim e decoder"
-Cohesion: 0.10
-Nodes (17): main, main, _model, _seedLike, main, _model, _seedLike, main (+9 more)
+### Community 81 - "legal cluster"
+Cohesion: 0.16
+Nodes (17): Tabela legal_document (append-only), client, contentMd, env, { values }, aceite, consentRoutes(), SEM_TERMO (+9 more)
 
-### Community 68 - "Botão ouvir e TTS"
+### Community 82 - "Release Identity & Versioning"
+Cohesion: 0.12
+Nodes (21): Q-A RIPD antes do estudo de impacto, Q-B criterio de promocao para producao, Q-C mitigacao do R2 sem pesquisa (aberta), Q-D testadores do teste fechado da Play sao QA, Q-E titular do registro do software (F-21), PROGRESS.md (pointer to spec/arquitetura.md §5), RNF-11 Operacao do plano de controle, RNF-12 Prazo de correcao de conteudo (+13 more)
+
+### Community 83 - "triage_controller cluster"
 Cohesion: 0.13
-Nodes (21): dispose, _startEngine, speechAvailabilityProvider, build, ListenButton, build, CompositionScreen, _CompositionScreenState (+13 more)
+Nodes (21): GuiaUbsApp, _loadEngine, speechAvailabilityProvider, build, ListenButton, build, CompositionScreen, _CompositionScreenState (+13 more)
 
-### Community 69 - "Esquema do user.db"
+### Community 84 - "destination_lock_test cluster"
 Cohesion: 0.10
-Nodes (20): allowMeteredDownload, fontScale, id, localeCode, migration, Preferences, primaryKey, readPreferences (+12 more)
+Nodes (20): LockTiming, commands, dest, dir, dispose, events, isolate, lock (+12 more)
 
-### Community 70 - "Downloader retomável"
+### Community 85 - "no_endorsement_test cluster"
+Cohesion: 0.10
+Nodes (20): atribuiAUnidade, _citaModelo, erros, _ligueSemTelefone, main, mencaoDaLoja, mencaoNeutra, negaEndosso (+12 more)
+
+### Community 86 - "CMS Env & Admin Scripts"
 Cohesion: 0.11
-Nodes (20): bytes, bytesSoFar, _client, close, connectTimeout, _download, DownloadCompleted, DownloadInterrupted (+12 more)
+Nodes (15): client, env, REPO_ROOT, { values }, client, env, REPO_ROOT, { values } (+7 more)
 
-### Community 71 - "Parser de documento legal"
+### Community 87 - "Better Auth Config & Schema"
+Cohesion: 0.18
+Nodes (16): AuthOptions, createAuth(), MIN_PASSWORD_LENGTH, SESSION_MAX_AGE_SECONDS, hashPassword(), PARAMETROS, verifyPassword(), account (+8 more)
+
+### Community 88 - "Pack Schema PackMeta"
 Cohesion: 0.10
-Nodes (20): asset, blocks, code, documents, flushParagraph, kind, legalAssetsFor, LegalBlock (+12 more)
+Nodes (21): type, type, PackMeta, packVersion, schemaVersion, additionalProperties, properties, required (+13 more)
 
-### Community 72 - "Tela de composição"
+### Community 89 - "content-schema cluster"
 Cohesion: 0.10
-Nodes (20): count, createState, current, full, message, _NoContent, onNext, _PrimaryAction (+12 more)
+Nodes (20): asset, card, cardTranslation, COLOR_TOKENS, document, documentTranslation, flowStep, flowStepTranslation (+12 more)
 
-### Community 73 - "Testes do downloader retomável"
-Cohesion: 0.10
-Nodes (20): cutAfterBytes, dest, downloader, _FakeOrigin, forceStatus, goodHash, _handle, ignoreRange (+12 more)
+### Community 90 - "Packer Extract & Worker"
+Cohesion: 0.14
+Nodes (18): hashConteudoGolden(), SQL_REVISAO_NAO_REVOGADA, Uf, ExtracaoOptions, extrairConteudo(), lerAtestadosDoBanco(), lerGoldenDoBanco(), literal() (+10 more)
 
-### Community 74 - "Arquitetura: monorepo e camadas"
-Cohesion: 0.10
-Nodes (21): Guia UBS Arquitetura de Implementacao (Blueprint), infra/Caddyfile, CMS construido por ultimo, cms/web (SPA React/Vite), contract/ (espinha dorsal de contratos), Schema Drizzle como fonte unica, hono/client inviavel; type safety via InferInsertModel/keyof, Item 23 - interface de operacao (cms/web) (+13 more)
-
-### Community 75 - "Repositório de conteúdo"
-Cohesion: 0.10
-Nodes (19): assetByRef, basePackLanguage, cardById, cardForOutcome, cardsOfKind, _db, documentsFor, flowOf (+11 more)
-
-### Community 76 - "Espaço em disco"
+### Community 91 - "disk_space cluster"
 Cohesion: 0.10
 Nodes (19): buf, checkDiskSpace, DiskSpaceVerdict, free, freeDiskBytes, _idxBavail, _idxBlocks, _idxFrsize (+11 more)
 
-### Community 77 - "Speaker (TTS)"
+### Community 92 - "assistant_lifecycle_test cluster"
 Cohesion: 0.11
-Nodes (19): _available, _detect, dispose, ensureInitialized, isAvailable, _probe, probeTimeout, SilentSpeaker (+11 more)
+Nodes (19): LlamaEngine, RuleOnlyEngine, TriageEngine, _UnavailableEngine, _FakeEngine, cancelamentos, carga, carregamentos (+11 more)
 
-### Community 78 - "Testes do speaker"
+### Community 93 - "speaker_test cluster"
 Cohesion: 0.11
 Nodes (19): awaitSpeakCompletion, _CountingTts, _FakeTts, getLanguages, hangForever, language, languageQueries, languages (+11 more)
 
-### Community 79 - "Testes da sessão de triagem"
+### Community 94 - "triage_session_test cluster"
 Cohesion: 0.10
 Nodes (19): available, build, db, dispose, hangForever, id, infer, inferCalls (+11 more)
 
-### Community 80 - "Conformidade da web do CMS"
-Cohesion: 0.13
-Nodes (17): AUTHORING_FIELDS, NomeDeEntidade, DERIVADAS_PELO_SERVIDOR, ENTIDADES_SEM_TELA, Campo, CAMPOS, CAMPOS_DE_TRADUCAO, MapaDeCampos (+9 more)
+### Community 95 - "acoes cluster"
+Cohesion: 0.15
+Nodes (14): RULE_STATUSES, RELEASE_STATUSES, Ator, ReleaseStatus, Transicao, TRANSICOES, Acao, acaoDe() (+6 more)
 
-### Community 81 - "Estado de retry do sync"
+### Community 96 - "Pack Schema Icons & Documents"
+Cohesion: 0.15
+Nodes (20): required, Document, SymptomToken, additionalProperties, required, type, required, required (+12 more)
+
+### Community 97 - "speaker cluster"
+Cohesion: 0.12
+Nodes (18): _available, _detect, dispose, ensureInitialized, isAvailable, _probe, probeTimeout, SilentSpeaker (+10 more)
+
+### Community 98 - "Sync Schedulers"
+Cohesion: 0.11
+Nodes (17): backoff, ModelSyncPolicy, modelSyncTaskName, requiresBatteryNotLow, requiresUnmetered, shouldAttemptDownload, true, withMeteredOverride (+9 more)
+
+### Community 99 - "sync_retry_state cluster"
 Cohesion: 0.11
 Nodes (18): backoffDelay, backoffElapsedAt, circuitClosedAt, circuitCooldown, circuitOpenUntil, clean, delay, failures (+10 more)
 
-### Community 82 - "Regra de roteamento"
+### Community 100 - "routing_rule cluster"
 Cohesion: 0.11
 Nodes (18): defaultOutcomeId, groupNo, id, matchedRuleId, maxSeverity, negated, outcomeId, outcomes (+10 more)
 
-### Community 83 - "CLAUDE.md e decisões"
+### Community 101 - "Triage Engine Prompt & Decoder"
 Cohesion: 0.11
-Nodes (19): CLAUDE.md (guia do repositorio), ADR-001 Vercel rejeitado, Codegen Drizzle -> Zod -> pack-schema.json -> freezed, content.db somente leitura (estrutural), CRUD gerado de content/registry.ts (If-Match, 428/409), Avaliador DNF compartilhado em contract/src/rules.ts, Hierarquia documental (PRD > espec > stack > lgpd > brainstorm > design), Zero dado pessoal (INV-2) (+11 more)
+Nodes (17): byNormalized, decodeSuggestion, matched, maxDecodedChars, outcome, window, words, buffer (+9 more)
 
-### Community 84 - "Login no CMS web"
-Cohesion: 0.20
-Nodes (15): sondar(), tentar(), conferirCodigo(), CREDENCIAL_INVALIDA, entrar(), EstadoDaEntrada, estadoDaSessao(), mensagemDeTrava() (+7 more)
-
-### Community 85 - "Contexto de sessão web"
+### Community 102 - "Consumer Widgets & Speech Locale"
 Cohesion: 0.12
-Nodes (12): Operador, Contexto, Sessao, EDITOR, json(), REVISOR, servidor(), SIMULACAO_PERIGOSA (+4 more)
+Nodes (19): buildOriginsProvider, localModelPickerProvider, speakerProvider, speechLocaleProvider, _ServicePicker, _VenuePicker, speakContent, LanguageScreen (+11 more)
 
-### Community 86 - "DDL do content.db"
+### Community 103 - "router_provider cluster"
+Cohesion: 0.11
+Nodes (17): _outlined, blocking, currentTerms, gubsRedirect, languageGatePath, null, refresh, setupGatePath (+9 more)
+
+### Community 104 - "rule-validation cluster"
+Cohesion: 0.16
+Nodes (16): Simulacao, agrupar(), assinaturaDoGrupo(), ProblemaDeRegra, RegraProposta, TermoProposto, validarRegra(), CorpoDeErro (+8 more)
+
+### Community 105 - "0000_content cluster"
 Cohesion: 0.26
 Nodes (18): `asset`, `card`, `card_translation`, `document`, `document_translation`, `flow_step`, `flow_step_translation`, `pack_meta` (+10 more)
 
-### Community 87 - "Pack schema: Asset e Document"
-Cohesion: 0.11
-Nodes (18): additionalProperties, type, definitions, Asset, DocumentTranslation, TokenTranslation, VenueTranslation, description (+10 more)
-
-### Community 88 - "Pack schema: RoutingRule"
-Cohesion: 0.11
-Nodes (19): anyOf, RoutingRule, type, maximum, minimum, type, clinicalSource, outcomeId (+11 more)
-
-### Community 89 - "Pack schema: RoutingRuleTerm"
+### Community 106 - "Pack Schema Rule Terms"
 Cohesion: 0.11
 Nodes (19): RoutingRuleTerm, maximum, minimum, type, maximum, minimum, type, groupNo (+11 more)
 
-### Community 90 - "Schema de conteúdo (Drizzle)"
-Cohesion: 0.11
-Nodes (18): asset, card, cardTranslation, document, documentTranslation, flowStep, flowStepTranslation, packMeta (+10 more)
-
-### Community 91 - "Shim C e bench nativo"
+### Community 107 - "gubs_llama cluster"
 Cohesion: 0.19
 Nodes (14): gubs_llama_ctx, load_prompts(), main(), now_us(), peak_rss_mb(), percentile(), gubs_backend_init_once(), gubs_llama_abi_version() (+6 more)
 
-### Community 92 - "Arquitetura: master do CMS"
-Cohesion: 0.14
-Nodes (19): admin_user (modelo user do Better Auth), approval (append-only, gatilho anti-auto-aprovacao), services/approval-workflow.ts, auth-schema-conformance.test.ts, Better Auth, Master do CMS (libSQL/sqld + Drizzle), Dual review em tres metades (papel, linha, quorum), packer extract.ts (so approved) (+11 more)
-
-### Community 93 - "Caminhos do app"
-Cohesion: 0.11
-Nodes (16): appSupportDirectory, dir, modelsDirectory, packsDirectory, _subdirectory, support, buffer, buildTriagePrompt (+8 more)
-
-### Community 94 - "Bench de inferência (lib)"
+### Community 108 - "inference_bench cluster"
 Cohesion: 0.11
 Nodes (17): BenchResult, cases, infer, iterations, latencies, latenciesMicros, loadMillis, max (+9 more)
 
-### Community 95 - "Tela Mais"
+### Community 109 - "more_screen cluster"
 Cohesion: 0.11
 Nodes (17): _aboutDescription, _aboutLabel, build, entry, _howToDescription, _howToLabel, icon, id (+9 more)
 
-### Community 96 - "Validação de regras"
-Cohesion: 0.18
-Nodes (15): Simulacao, agrupar(), assinaturaDoGrupo(), ProblemaDeRegra, RegraProposta, TermoProposto, validarRegra(), CorpoDeErro (+7 more)
+### Community 110 - "privacy_screen cluster"
+Cohesion: 0.12
+Nodes (17): body, build, _confirming, createState, enabled, label, _Notice, spoken (+9 more)
 
-### Community 97 - "Cliente HTTP do CMS web"
-Cohesion: 0.23
-Nodes (13): acionar(), bruto(), classificar(), conferir(), gravar(), ler(), Opcoes, versaoDoEtag() (+5 more)
-
-### Community 98 - "Telas de conteúdo do CMS"
-Cohesion: 0.23
-Nodes (16): criar(), remover(), caminhoDaLinha(), campos(), consultaDaChave(), ehEntidade(), FormularioDeConteudo(), apagar() (+8 more)
-
-### Community 99 - "Pack schema: deprecated"
+### Community 111 - "model_url_check cluster"
 Cohesion: 0.11
-Nodes (18): maximum, minimum, type, enum, type, deprecated, kind, properties (+10 more)
+Nodes (17): config, defines, file, huggingFaceExceptionSha256, huggingFaceExceptionUrl, main, mode, model (+9 more)
 
-### Community 100 - "CLI do packer"
-Cohesion: 0.19
-Nodes (16): Args, main(), OUT_DIR, parseArgs(), REPO_ROOT, report(), requireEnv(), resolveFromRepo() (+8 more)
+### Community 112 - "release_permissions cluster"
+Cohesion: 0.11
+Nodes (17): _androidNamespace, declared, declaredPermissions, defaultReleaseManifestPath, diffPermissions, document, isClean, isStale (+9 more)
 
-### Community 101 - "Severidade"
+### Community 113 - "client cluster"
+Cohesion: 0.22
+Nodes (15): preCondicao0009(), createDatabaseClient(), DB_DIR, DEFAULT_DATABASE_URL, MIGRATIONS_DIR, migrationStatements(), normalize(), runMigrations() (+7 more)
+
+### Community 114 - "severity cluster"
 Cohesion: 0.12
 Nodes (16): degraded, GubsSeverity, levels, matchedRuleId, max, mergeVerdict, min, outcomeId (+8 more)
 
-### Community 102 - "Ações de release"
-Cohesion: 0.18
-Nodes (13): ReleaseStatus, buscar(), Acao, acaoDe(), ACOES, ROTULO_DO_ESTADO, ListaDeRegras(), ListaDeReleases() (+5 more)
+### Community 115 - "token_tile cluster"
+Cohesion: 0.12
+Nodes (15): iconForRef, iconForToken, _icons, unknownIcon, build, disabled, justRejected, onTap (+7 more)
 
-### Community 103 - "Ícones do launcher"
+### Community 116 - "in_memory_pack cluster"
+Cohesion: 0.12
+Nodes (14): buildInMemoryPack, db, ddlFiles, dir, goldenCasesFile, repoRoot, _sqlFilesIn, _statementBreak (+6 more)
+
+### Community 117 - "triggers cluster"
+Cohesion: 0.26
+Nodes (15): ROOT, TARGET, VERSION_COLUMN, appendOnly(), approvedRuleImmutable(), buildTriggerSql(), goldenDeactivationFinal(), goldenNoDeactivateRedFlag() (+7 more)
+
+### Community 118 - "campos cluster"
+Cohesion: 0.16
+Nodes (14): NomeDeEntidade, DERIVADAS_PELO_SERVIDOR, ENTIDADES_SEM_TELA, Campo, CAMPOS, CAMPOS_DE_TRADUCAO, MapaDeCampos, META (+6 more)
+
+### Community 119 - "2026-10-28-issue-31-escritor-unico-parcial cluster"
+Cohesion: 0.12
+Nodes (17): DestinationLock (trava O_EXCL + batimento + pid), Nome da trava com ponto (.<destino>.trava) escapa dropUnreferenced, Primeiro plano espera, worker desiste, Corrida no pack-<sha>.db.parcial poe pack legítimo na blacklist (FSM-B B10), ResumableDownloader (toma trava antes do disco, solta apos rename), Lista fechada de 8 permissões do release (PermissionDiff), Registro público de atestados AT-NNNN (seed/golden/atestados.yaml), Portão de revisão clínica golden (avaliarRevisao/avaliarAtestado: ausente|invalida|valida) (+9 more)
+
+### Community 120 - "ic_launcher_monochrome cluster"
 Cohesion: 0.14
 Nodes (16): Adaptive icon foreground (hdpi): pale map pin with green cross and road/hills on transparent layer, Launcher icon (legacy, hdpi): white map pin with green medical cross over green background, winding road and hills below, Adaptive icon monochrome (hdpi): black pin silhouette with knocked-out (DstOut) cross, road and hills for themed icons, Adaptive icon foreground (mdpi): pale map pin with green cross and road/hills on transparent layer, Launcher icon (legacy, mdpi): white map pin with green medical cross over green background, winding road and hills below, Adaptive icon monochrome (mdpi): black pin silhouette with knocked-out (DstOut) cross, road and hills for themed icons, Adaptive icon foreground (xhdpi): pale map pin with green cross and road/hills on transparent layer, Launcher icon (legacy, xhdpi): white map pin with green medical cross over green background, winding road and hills below (+8 more)
 
-### Community 104 - "Gravador de telemetria"
+### Community 121 - "telemetry_recorder cluster"
 Cohesion: 0.12
 Nodes (15): bucketDay, _byDay, clear, _dayOf, days, increment, isEmpty, metrics (+7 more)
 
-### Community 105 - "LlamaEngine"
+### Community 122 - "llama_engine cluster"
 Cohesion: 0.12
 Nodes (15): contextTokens, dispose, id, infer, isAvailable, maxTokens, model, runner (+7 more)
 
-### Community 106 - "Testes do LlamaEngine"
+### Community 123 - "legal_document cluster"
+Cohesion: 0.12
+Nodes (15): code, documents, gemmaAssetsFor, GemmaDocuments, gemmaNoticeAsset, gemmaNoticeLine, legalAssetsFor, loadGemmaDocuments (+7 more)
+
+### Community 124 - "wcag cluster"
+Cohesion: 0.12
+Nodes (14): gubsTextScaler, maxTextScale, _referenceFontSize, systemTextScaleFactor, textScaleIsCapped, aaLargeTextOrUi, aaNormalText, channel (+6 more)
+
+### Community 125 - "Telemetry & L10n Tests"
+Cohesion: 0.12
+Nodes (14): main, map, metrics, names, schema, _schemaMetricNames, _arb, es (+6 more)
+
+### Community 126 - "llama_engine_test cluster"
 Cohesion: 0.12
 Nodes (15): alive, calls, dispose, disposed, generate, isAlive, lastMaxTokens, lastPrompt (+7 more)
 
-### Community 107 - "tsconfig do CMS"
+### Community 127 - "db cluster"
+Cohesion: 0.24
+Nodes (11): APPEND_ONLY_TABLES, PII_COLUMNS, VERSIONED_TABLES, atestado(), TERMO(), APPEND_ONLY_ROWS, freshDatabase(), NOW_MS (+3 more)
+
+### Community 128 - "TS Config"
 Cohesion: 0.12
 Nodes (15): compilerOptions, esModuleInterop, module, moduleResolution, noEmit, noUncheckedIndexedAccess, skipLibCheck, strict (+7 more)
 
-### Community 108 - "Manifest schema: limites"
+### Community 129 - "Manifest Schema Properties"
 Cohesion: 0.12
 Nodes (16): type, minLength, type, exclusiveMinimum, maximum, type, properties, assets (+8 more)
 
-### Community 109 - "tsconfig do contract"
+### Community 130 - "Pack Schema Routing Rules"
+Cohesion: 0.12
+Nodes (16): RoutingRule, type, maximum, minimum, type, clinicalSource, outcomeId, priority (+8 more)
+
+### Community 131 - "Contract TypeScript Config"
 Cohesion: 0.12
 Nodes (15): compilerOptions, esModuleInterop, module, moduleResolution, noEmit, noUncheckedIndexedAccess, skipLibCheck, strict (+7 more)
 
-### Community 110 - "SQLite nativo"
-Cohesion: 0.13
-Nodes (13): _configured, configureSqliteForHost, failures, _openFirstAvailable, sqliteCandidates, _allEvents, main, result (+5 more)
+### Community 132 - "models-policy cluster"
+Cohesion: 0.23
+Nodes (14): ADR-0004, canonico(), expandirPrefixos(), lerPolitica(), main(), mergeModelsPolicy(), missingPermissions(), modelsStatement() (+6 more)
 
-### Community 111 - "Manifest schema: bytes"
+### Community 133 - "legal_text cluster"
+Cohesion: 0.15
+Nodes (14): asset, blocks, flushParagraph, kind, LegalBlock, LegalBlockKind, LegalDocument, paragraph (+6 more)
+
+### Community 134 - "manifest_verifier cluster"
+Cohesion: 0.15
+Nodes (14): _decodeHex, detail, keys, manifest, ManifestAccepted, ManifestOutcome, ManifestRejected, ManifestRejection (+6 more)
+
+### Community 135 - "pack_sync_scheduler_test cluster"
+Cohesion: 0.14
+Nodes (13): _FixedRandom, main, nextBool, nextDouble, nextInt, _value, appId, main (+5 more)
+
+### Community 136 - "Manifest Schema Artifact Refs"
 Cohesion: 0.15
 Nodes (15): exclusiveMinimum, maximum, type, properties, properties, bytes, ref, sha256 (+7 more)
 
-### Community 112 - "tsconfig do packer"
+### Community 137 - "Pack Schema Venue Flow Steps"
+Cohesion: 0.15
+Nodes (15): FlowStep, additionalProperties, properties, type, enum, stepOrder, venueId, maximum (+7 more)
+
+### Community 138 - "Packer TypeScript Config"
 Cohesion: 0.13
 Nodes (14): compilerOptions, esModuleInterop, module, moduleResolution, noEmit, noUncheckedIndexedAccess, skipLibCheck, strict (+6 more)
 
-### Community 113 - "Conteúdo ativo"
+### Community 139 - "pack_background_sync cluster"
 Cohesion: 0.14
-Nodes (13): close, _db, hasContent, packVersion, reload, _repository, store, _version (+5 more)
+Nodes (13): app_build.dart, cancelPackSync, _constraintsFrom, packManifestUri, packManifestUrl, policy, runPackSyncTask, schedulePackSync (+5 more)
 
-### Community 114 - "Estado raiz do app"
-Cohesion: 0.30
-Nodes (14): build, _GuiaUbsAppState, initState, flutterLocaleProvider, fontScaleProvider, localeControllerProvider, meteredDownloadProvider, setupCompletedProvider (+6 more)
+### Community 140 - "Triage & Sync FSM Tests"
+Cohesion: 0.14
+Nodes (12): TriageTransition, _allEvents, main, result, _take, _allEvents, main, result (+4 more)
 
-### Community 115 - "Invariantes e log de fases"
-Cohesion: 0.18
-Nodes (14): Semantica de cor fixa (verde/vermelho/azul/lilas), Dual review em tres metades (papel, linha, quorum), Red flag => EMERGENCY (INV-1), Escala de severity_level pertence ao pack (severityFor), log.md (diario de fases), Correcao de contraste verde/vermelho (1,01 -> 1,55), Manifest publicado por ultimo, Maior severidade vence, prioridade so desempata (+6 more)
+### Community 141 - "golden-import.test cluster"
+Cohesion: 0.15
+Nodes (8): AGORA, ATESTADOS_CMS, contagem(), importar(), q(), REG, REV1, REV2
 
-### Community 116 - "Gerador de gatilhos"
+### Community 142 - "CMS Roles & Permissions"
+Cohesion: 0.27
+Nodes (9): client, env, { values }, can(), isAdminRole(), PERMISSIONS, ROLE_PERMISSIONS, ADMIN_ROLES (+1 more)
+
+### Community 143 - "golden-routes.test cluster"
+Cohesion: 0.23
+Nodes (10): ATESTADO, ATESTADO_2, CASO, contar(), desativar(), linha(), post(), registrar() (+2 more)
+
+### Community 144 - "Pack Schema Routing Outcomes"
+Cohesion: 0.15
+Nodes (13): type, RoutingOutcome, cardId, severityLevel, additionalProperties, properties, required, type (+5 more)
+
+### Community 145 - "app_build cluster"
+Cohesion: 0.17
+Nodes (10): AppBuildProbe, appBuildSatisfies, escreve, prefixo, readAppBuild, main, package:flutter/foundation.dart, package:guia_ubs/sync/app_build.dart (+2 more)
+
+### Community 146 - "legal_pages_test cluster"
+Cohesion: 0.17
+Nodes (11): ManifestFormatException, LlamaShimException, main, out, parágrafo, LegalPagesException, Exception, Linha um do (+3 more)
+
+### Community 147 - "golden cluster"
 Cohesion: 0.26
-Nodes (12): ROOT, TARGET, APPEND_ONLY_TABLES, VERSION_COLUMN, VERSIONED_TABLES, appendOnly(), approvedRuleImmutable(), buildTriggerSql() (+4 more)
+Nodes (10): comandosDeDesativacao(), comMotivo, goldenRoutes(), motivoValido(), motivoComDadoPessoal(), novaRevisao, novoCaso, semAcento() (+2 more)
 
-### Community 117 - "Simulação de regras"
-Cohesion: 0.25
-Nodes (12): carregarModelo(), comProposta(), ModeloDeRegras, MudancaDeCaso, simularRegra(), desfechoPadrao(), evaluate(), Outcome (+4 more)
-
-### Community 118 - "Build do pack"
-Cohesion: 0.22
-Nodes (11): BuildOptions, buildPack(), BuildResult, buildTimestamp(), lerDesfechos(), readDdl(), readRuleModel(), readSeedFiles() (+3 more)
-
-### Community 119 - "Tela Sobre"
-Cohesion: 0.18
-Nodes (12): aboutLogos, AboutScreen, AppRelease, appReleaseProvider, build, _ClinicalNotice, label, _LicensesButton (+4 more)
-
-### Community 120 - "Testes de invariantes do banco"
-Cohesion: 0.33
-Nodes (8): migrationStatements(), PII_COLUMNS, APPEND_ONLY_ROWS, freshDatabase(), NOW_MS, seedClinicalChain(), seedIdentity(), TestDatabase
-
-### Community 121 - "Arquitetura: pack e assinatura"
-Cohesion: 0.18
-Nodes (13): Anti-downgrade (INV-7), asset (global), content.db (device, read-only, assinado), Regras em forma normal disjuntiva (routing_rule_term), Assinatura Ed25519 do manifest canonico, Corte global x municipal imposto pelas FKs, Item 13 - telas estaticas, manifest.json (contrato de artefato) (+5 more)
-
-### Community 122 - "Arquitetura: CRUD e packer"
-Cohesion: 0.22
-Nodes (13): buildPack (packer), contract/src/rules.ts (avaliador DNF + desfechoPadrao), content/registry.ts (CRUD gerado), db/errors.ts, Desfecho padrao derivado da menor severidade, golden_case / suite golden clinica, Item 18 - CRUD, travamento otimista, editor de regras, Item 26 - desfecho padrao derivado no packer (+5 more)
-
-### Community 123 - "Redirect do roteador"
-Cohesion: 0.17
-Nodes (11): blocking, gubsRedirect, languageGatePath, null, refresh, setupGatePath, spec, ../app_router.dart (+3 more)
-
-### Community 124 - "GubsScaffold"
-Cohesion: 0.17
-Nodes (11): accent, _backTarget, build, child, GubsScaffold, location, onBack, onListen (+3 more)
-
-### Community 125 - "Manifest schema: itens"
+### Community 148 - "Manifest Schema Pack Items"
 Cohesion: 0.20
 Nodes (12): items, additionalProperties, required, type, bytes, ref, sha256, additionalProperties (+4 more)
 
-### Community 126 - "Release do manifest"
-Cohesion: 0.23
-Nodes (11): buildDate(), buildManifest(), CONTENT_TYPES, contentTypeFor(), ManifestInput, publish(), putObject(), S3Target (+3 more)
-
-### Community 127 - "Arquitetura: roadmap do app"
-Cohesion: 0.18
-Nodes (12): Item 12 - FSM-A e telas clinicas, Item 14 - privacidade e telemetria, Item 15 - sync endurecido, MetricKey enum (allowlist fechada), Fase 2 - App (CAP-01..13), Guard de quiescencia (FSM-A em S0_IDLE), red_flag_gate.dart (funcao pura e total), callbackDispatcher unico do WorkManager (+4 more)
-
-### Community 128 - "Protótipos de design"
-Cohesion: 0.20
-Nodes (12): Protótipo interativo design.html, Fluxo de telas (Como você está? → Onde dói → O que sente → Onde ir), i18n pt/es do protótipo (data-i18n), Protótipo do Selo de procedência, Papéis MD3 tertiary (lilás) do selo, Resultados: emergência agora / UBS hoje / cuide em casa, FSM-A Sessão de Triagem, INV-1 Red flag ⇒ EMERGENCY (LLM nunca rebaixa) (+4 more)
-
-### Community 129 - "CI do app e termos"
-Cohesion: 0.18
-Nodes (11): CI workflow app (Flutter), golden_clinical_test.dart (suite golden no app), Job interop (assina e verifica agora), analysis_options.yaml (lints do app), Terminos de uso (es, borrador), Termos de uso (pt, minuta), Fixtures do sync assinadas pelo packer real, Conteudo so com assinatura Ed25519 e dual review (INV-3/4) (+3 more)
-
-### Community 130 - "Testes de conteúdo ativo"
-Cohesion: 0.18
-Nodes (10): ActiveContent, PackStore, active, _devKeys, install, main, store, tmp (+2 more)
-
-### Community 131 - "Navegação da casca"
-Cohesion: 0.18
-Nodes (10): AppLocale, LocaleController, db, initialLocation, locale, main, pumpAndSettle, pumpApp (+2 more)
-
-### Community 132 - "Testes do RuleOnlyEngine"
-Cohesion: 0.18
-Nodes (10): RuleModel, db, engine, main, model, _subsets, tokens, _tokensInRules (+2 more)
-
-### Community 133 - "Tema GubsTheme"
+### Community 149 - "gubs_theme cluster"
 Cohesion: 0.18
 Nodes (10): base, buildGubsTheme, copyWith, gubsDarkTheme, gubsLightTheme, minimumTarget, scheme, gubs_colors.dart (+2 more)
 
-### Community 134 - "Testes do agendador de sync"
+### Community 150 - "check_release_permissions cluster"
 Cohesion: 0.18
-Nodes (10): _FixedRandom, main, nextBool, nextDouble, nextInt, _value, package:guia_ubs/sync/model_sync_scheduler.dart, package:guia_ubs/sync/pack_sync_scheduler.dart (+2 more)
+Nodes (10): 0, declared, diff, main, merged, path, runCheck, source (+2 more)
 
-### Community 135 - "Testes de i18n"
-Cohesion: 0.18
-Nodes (9): _arb, es, _keys, main, pt, main, package:flutter/widgets.dart, package:guia_ubs/l10n/app_localizations.dart (+1 more)
-
-### Community 136 - "Topologia do compose"
-Cohesion: 0.33
-Nodes (11): Autenticacao Better Auth mapeada em admin_user com 2FA obrigatoria, Stack 100% open source (sqld, MinIO+Caddy, Compose+Ansible), Chave privada Ed25519 nunca toca o processo HTTP, compose.yaml (topologia de producao), Servico cms (sem ports), Servico db (libsql-server sqld), Servico edge (Caddy, TLS), compose.override.yaml (dev) (+3 more)
-
-### Community 137 - "Pack schema: propriedades"
+### Community 151 - "Pack Schema Asset Fields"
 Cohesion: 0.18
 Nodes (11): properties, maximum, minimum, type, type, bytes, path, ref (+3 more)
 
-### Community 138 - "Telemetry schema: campos"
+### Community 152 - "Pack Schema Asset Kinds"
+Cohesion: 0.18
+Nodes (11): enum, audio, body_part, document, icon, image, info, modifier (+3 more)
+
+### Community 153 - "Telemetry Schema Cohort Fields"
 Cohesion: 0.18
 Nodes (11): minLength, type, properties, minLength, type, maximum, minimum, type (+3 more)
 
-### Community 139 - "Telemetry schema: métricas"
+### Community 154 - "Telemetry Schema Metric Keys"
 Cohesion: 0.18
 Nodes (11): enum, crash_total, inference_ms_p50, inference_ms_p95, session_total, sync_failure_total, sync_success_total, triage_completed_total (+3 more)
 
-### Community 140 - "Escolha do SLM (ADR-003)"
+### Community 155 - "endpoint_config cluster"
 Cohesion: 0.20
-Nodes (11): ADR-003 (orcamento 1,2 GB, p95 3-5 s), Bench do item 8 (SLM em aparelho), native/llama_shim/bench_main.c, Fox-1-1.6B (rejeitado), Gemma 3 1B Q4_K_M, llama_engine.dart, native/llama_shim (shim C de 4 funcoes), Fase 1 - PoC (R1,H2,H3) (+3 more)
+Nodes (9): b, _debugBuild, false, h, ip, _isLocalAddress, isLocalOrReservedHost, isUsableEndpoint (+1 more)
 
-### Community 141 - "Arquitetura: sync endurecido"
-Cohesion: 0.24
-Nodes (11): Blacklist pelo hash dos bytes do manifest, Commit pelo rename do manifest.json, espec.md, Politica fail-closed (indeterminacao -> EMERGENCY), Item 9 - sync_service (FSM-B), manifest_verifier.dart, pack_store.dart, resumable_downloader.dart (Range + SHA-256) (+3 more)
-
-### Community 142 - "PRD e marcos"
-Cohesion: 0.18
-Nodes (11): Brainstorm do Projeto, Definição do MVP (v1.0), Marcos de Entrega M1–M7, RF-13 Ajustes de apresentação persistidos, RF-14 Documentos legais embarcados, RF-15 Selo de procedência no resultado, LGPD-RF03 Gerenciamento de preferências de privacidade, CAP-06 Resposta multimodal + selo de procedência (+3 more)
-
-### Community 143 - "Avisos de privacidade e ADRs"
+### Community 156 - "assistant_lifecycle cluster"
 Cohesion: 0.20
-Nodes (10): Aviso de privacidad (es, borrador), Aviso de privacidade (pt, minuta), Dependencia drift (user.db), ADR-003 download do modelo SLM no 1o acesso, APPEND_ONLY_TABLES como constante percorrida pelo teste, Degradacao em escada (llama.cpp -> MediaPipe -> regras -> estatico), Offline-only em runtime (duas chamadas de rede), Telemetria: allowlist como enum, sem envio (+2 more)
+Nodes (9): AssistantLifecycle, _load, onAllowed, _start, _starting, _stop, dart:async, Future (+1 more)
 
-### Community 144 - "Tela de privacidade"
-Cohesion: 0.27
-Nodes (10): GuiaUbsApp, preferencesProvider, telemetryConsentProvider, telemetryProvider, PrivacyScreen, _PrivacyScreenState, _setTelemetry, _wipe (+2 more)
+### Community 157 - "manifest_signing cluster"
+Cohesion: 0.20
+Nodes (9): generate, _keyPair, manifestTemplate, publicKeyHex, sign, TestSigner, package:cryptography/cryptography.dart, package:guia_ubs/sync/pack_manifest.dart (+1 more)
 
-### Community 145 - "Conformidade schema autoria×pack"
+### Community 158 - "release_permissions_test cluster"
+Cohesion: 0.20
+Nodes (9): _herdadas, _herdadasXml, _listaXml, main, manifest, _toolsNs, usesPermission, ../../tool/check_release_permissions.dart (+1 more)
+
+### Community 159 - "schema-conformance.test cluster"
 Cohesion: 0.20
 Nodes (7): AUTHORING_ONLY_COLUMNS, AUTHORING_TABLES_WITHOUT_PACK_COUNTERPART, PACK_TABLES_WITHOUT_AUTHORING_COUNTERPART, authoringTables, ColumnShape, packTables, contentSchema
 
-### Community 146 - "Manifest schema: assinatura"
+### Community 160 - "publishing cluster"
+Cohesion: 0.22
+Nodes (9): approval, APPROVAL_DECISIONS, emLista(), goldenAttestation, goldenCase, goldenCaseReview, goldenCaseReviewRevocation, goldenRun (+1 more)
+
+### Community 161 - "Manifest Schema Signature Fields"
 Cohesion: 0.20
 Nodes (10): const, type, minLength, type, alg, keyId, value, properties (+2 more)
 
-### Community 147 - "Pack schema: ServiceDocument"
+### Community 162 - "Pack Schema Service Documents"
 Cohesion: 0.20
 Nodes (10): ServiceDocument, type, documentId, required, maximum, minimum, type, additionalProperties (+2 more)
 
-### Community 148 - "pubspec e dependências"
+### Community 163 - "app_paths cluster"
 Cohesion: 0.22
-Nodes (9): l10n.yaml (ARB pt template, classe L), pubspec.yaml do app, Dependencia cryptography (Ed25519), Dependencia ffi (shim nativo), Dependencia workmanager, ADR-002 Dart nao fala com llama.h (shim C de 4 funcoes), Um unico callbackDispatcher do WorkManager, CMakeLists do shim libgubs_llama (+1 more)
+Nodes (8): appSupportDirectory, dir, modelsDirectory, packsDirectory, _subdirectory, support, package:path_provider/path_provider.dart, return
 
-### Community 149 - "Conexão do user.db"
+### Community 164 - "UI Metrics Constants"
 Cohesion: 0.22
-Nodes (8): dir, inMemoryUserDatabase, openUserDatabase, _userDbFile, ../core/app_paths.dart, package:drift/drift.dart, package:drift/native.dart, user_database.dart
+Nodes (8): localeSwitchBudget, maxElementsPerScreen, maxNavigationDepth, minTouchTarget, radiusButton, radiusCard, sessionIdleTimeout, spacing
 
-### Community 150 - "Decoder do motor"
-Cohesion: 0.22
-Nodes (8): byNormalized, decodeSuggestion, matched, maxDecodedChars, outcome, window, words, triage_engine.dart
-
-### Community 151 - "RedFlagGate"
-Cohesion: 0.22
-Nodes (8): evaluate, fallback, false, groups, isRedFlag, null, ruleMatches, ../domain/routing_rule.dart
-
-### Community 152 - "Utilitário WCAG"
-Cohesion: 0.22
-Nodes (8): aaLargeTextOrUi, aaNormalText, channel, contrastRatio, hex, la, lb, relativeLuminance
-
-### Community 153 - "Testes de telemetria"
-Cohesion: 0.22
-Nodes (8): main, map, metrics, names, schema, _schemaMetricNames, package:guia_ubs/telemetry/metric_key.dart, package:guia_ubs/telemetry/telemetry_recorder.dart
-
-### Community 154 - "Permissões RBAC"
-Cohesion: 0.42
-Nodes (6): can(), isAdminRole(), PERMISSIONS, ROLE_PERMISSIONS, ADMIN_ROLES, meRoutes()
-
-### Community 155 - "Manifest schema: raiz"
+### Community 165 - "Manifest Schema Required Fields"
 Cohesion: 0.22
 Nodes (9): municipality, packVersion, schemaVersion, required, assets, minAppBuild, pack, publishedAt (+1 more)
 
-### Community 156 - "Arquitetura: banco master"
+### Community 166 - "imagem-docker.test cluster"
+Cohesion: 0.28
+Nodes (6): df, Estagio, estagios(), fontesCopiadas(), RAIZ, ultimoEstagio()
+
+### Community 167 - "sqlite_native cluster"
 Cohesion: 0.25
-Nodes (9): APPEND_ONLY_TABLES constante, audit_entry (append-only, actor_id nulavel), check() em vez de enum do Drizzle, Item 11 - content/ + prefs/, Item 16 - banco master do CMS, lgpd_surface_test.dart, Recuo de traducao para pt (Localized.isFallback), triggers.sql idempotente (+1 more)
+Nodes (7): _configured, configureSqliteForHost, failures, _openFirstAvailable, sqliteCandidates, dart:ffi, package:sqlite3/open.dart
 
-### Community 157 - "Usuários-alvo e FSM-B"
-Cohesion: 0.22
-Nodes (9): Vantagem Competitiva (Moat), Usuários-alvo (rurais, imigrantes, baixo letramento), Especificação Técnica de Engenharia (Spec), FSM-B Ciclo de Vida do Content Pack, RF-10 Sincronização de oportunidade, PRD Técnico (Single Source of Truth), Guia UBS (produto), Jobs-to-be-Done (JTBD-1..3) (+1 more)
-
-### Community 158 - "RFs de SLM e degradação"
+### Community 168 - "red_flag_gate cluster"
 Cohesion: 0.25
-Nodes (9): RF-05 Inferência SLM local, RF-12 Degradação graciosa (RuleOnlyEngine), RNF-03 Footprint (≤ 1,2 GB), RNF-09 Compatibilidade (minSdk 26, RAM 4 GB), LGPD-RF13 Tratamento de dados sensíveis (saúde), ADR-002 Shim C de 4 funções para llama.cpp, ADR-003 Orçamentos de footprint e latência elevados, Gemma 3 1B Q4_K_M (+1 more)
+Nodes (7): evaluate, fallback, false, groups, isRedFlag, null, ruleMatches
 
-### Community 159 - "Tela de setup"
-Cohesion: 0.32
-Nodes (7): localModelPickerProvider, provisioningProvider, build, SetupScreen, ../onboarding/onboarding_screen.dart, package:flutter_riverpod/flutter_riverpod.dart, package:go_router/go_router.dart
-
-### Community 160 - "Testes do verificador"
-Cohesion: 0.25
-Nodes (7): _devKeys, _fixture, main, verifier, package:guia_ubs/sync/manifest_verifier.dart, package:guia_ubs/sync/pack_signing_keys.dart, ../support/manifest_signing.dart
-
-### Community 161 - "Gerador do ícone"
+### Community 169 - "gen_launcher_icon cluster"
 Cohesion: 0.29
 Nodes (7): CLARO, DENSIDADES, gerar_densidade(), RES, gen_launcher_icon.sh script, SVG, VERDE
 
-### Community 162 - "Telemetry schema: padrões"
+### Community 170 - "Telemetry Schema Bucket Fields"
 Cohesion: 0.25
 Nodes (8): pattern, type, maximum, minimum, type, properties, bucketDay, kCount
 
-### Community 163 - "Arquitetura: casca do app"
+### Community 171 - "design cluster"
 Cohesion: 0.29
-Nodes (8): app_routes.dart (mapa de rotas como dado), design.html, gubs_colors.dart (cor por severidade), gubs_theme.dart, Excecao da INV-8 restrita a requiresModel, Item 10 - casca do app, rendered_contrast_test.dart, router_provider.dart (gubsRedirect puro)
+Nodes (8): Prototipo interativo Guia UBS, Telas iconograficas: Onde doi, O que sente, Onde ir, O que levar, Alternancia pt/es via data-i18n, Cartoes de resultado: emergencia, UBS hoje, cuidar em casa, Lilas = procedencia/automacao (nunca em conteudo clinico), Selo de procedencia - tela de resultado, RF-15 Selo de procedencia no resultado, RNF-06 Acessibilidade (64 dp, max 8 elementos, cor fixa)
 
-### Community 164 - "Risco, módulos e ADR-001"
-Cohesion: 0.29
-Nodes (8): Análise de Risco e SPOF (Chaos Engineering), LGPD-RF06 Compartilhamento com operadores, Arquitetura de Módulos (Bounded Contexts), Plano de Controle (cms + packer + sqld), ADR-001 Vercel rejeitado, Auditoria Open Source, docker-compose.yaml de Síntese (topologia de produção), Para o Sponsor — por que app offline precisa de serviço
-
-### Community 165 - "Hierarquia de motores"
-Cohesion: 0.29
-Nodes (7): LlamaEngine, RuleOnlyEngine, TriageEngine, _UnavailableEngine, _FakeEngine, _FakeEngine, _FakeEngine
-
-### Community 166 - "Testes da FSM-A"
-Cohesion: 0.29
-Nodes (6): TriageTransition, _allEvents, main, result, _take, package:guia_ubs/triage/orchestrator/triage_fsm.dart
-
-### Community 167 - "Escala de texto"
-Cohesion: 0.29
-Nodes (6): gubsTextScaler, maxTextScale, _referenceFontSize, systemTextScaleFactor, textScaleIsCapped, dart:math
-
-### Community 168 - "Manifest schema: signature"
+### Community 172 - "Manifest Schema Signature"
 Cohesion: 0.29
 Nodes (7): signature, additionalProperties, required, type, alg, keyId, value
 
-### Community 169 - "Telemetry schema: raiz"
+### Community 173 - "Telemetry Schema Root"
 Cohesion: 0.29
 Nodes (6): additionalProperties, description, $id, $schema, title, type
 
-### Community 170 - "Telemetry schema: metrics"
+### Community 174 - "Telemetry Schema Metrics"
 Cohesion: 0.29
 Nodes (7): minimum, type, additionalProperties, propertyNames, type, metrics, type
 
-### Community 171 - "Telemetry schema: coorte"
+### Community 175 - "Telemetry Schema Cohort"
 Cohesion: 0.29
 Nodes (7): additionalProperties, required, type, municipality, packVersion, cohort, appVersion
 
-### Community 172 - "Invariantes e LGPD-RF01"
-Cohesion: 0.43
-Nodes (7): INV-3 Pack ativo verificado Ed25519, INV-5 Zero PII em disco, log ou rede, INV-7 Versão de pack monotônica (anti-downgrade), Políticas de Consistência (ACID device, BASE frota), RF-11 Verificação de integridade e swap atômico, LGPD-RF01 Minimização e não-coleta, Invariantes de Negócio
+### Community 176 - "publish-model.test cluster"
+Cohesion: 0.29
+Nodes (3): POLITICA_DOS_PACKS, RAIZ, SCRIPT
 
-### Community 173 - "CI do contract"
+### Community 177 - "SLM Model Catalog"
 Cohesion: 0.33
-Nodes (6): CI workflow contract (TS), Migracao e gatilhos em dia (cms:check), Validacao do compose e Caddyfile, Auditoria de dependencias (npm audit high), Portoes do pacote (pack:check), triggers.sql idempotente fora do journal
+Nodes (5): activeModel, gemma3_1bQ4, modelUrl, ModelArtifact, model_downloader.dart
 
-### Community 174 - "Chaves de assinatura"
-Cohesion: 0.33
-Nodes (5): devPackSigningKeyK1, _k1, _k2, packSigningKeys, Map
-
-### Community 175 - "Gerador de logos"
+### Community 178 - "gen_about_logos cluster"
 Cohesion: 0.33
 Nodes (5): ALTURA, DESTINO, LOGOS, ORIGEM, gen_about_logos.sh script
 
-### Community 176 - "Manifest schema: cabeçalho"
+### Community 179 - "Manifest Schema Root"
 Cohesion: 0.33
 Nodes (5): additionalProperties, $id, $schema, title, type
 
-### Community 177 - "Gerador de placeholders"
+### Community 180 - "check-model-endpoint cluster"
+Cohesion: 0.47
+Nodes (3): nok(), ok(), check-model-endpoint.sh script
+
+### Community 181 - "publish-model cluster"
+Cohesion: 0.60
+Nodes (5): env_get(), fail(), mc_run(), rollback(), publish-model.sh script
+
+### Community 182 - "generate-placeholders cluster"
 Cohesion: 0.33
 Nodes (3): rows, SEED_DIR, sql
 
-### Community 178 - "Privacy by Design"
-Cohesion: 0.33
-Nodes (6): Especificação de Conformidade LGPD, Direitos dos Titulares (art. 18), LGPD-RF14 Telemetria e anti-reidentificação, Tese central: Privacy by Design em grau máximo, North Star e Métricas, Segurança por Design
-
-### Community 179 - "Governança LGPD no CMS"
+### Community 183 - "CMS Governance Tables"
 Cohesion: 0.40
 Nodes (4): auditEntry, consentRecord, LEGAL_DOC_TYPES, legalDocument
 
-### Community 180 - "Editor de regra"
-Cohesion: 0.60
-Nodes (5): EditorDeRegra(), abrirRevisao(), corpoDaRegra(), salvar(), simular()
-
-### Community 181 - "Telemetry schema: required"
+### Community 184 - "Telemetry Schema Required Fields"
 Cohesion: 0.40
 Nodes (5): required, bucketDay, cohort, kCount, metrics
 
-### Community 182 - "Logos institucionais"
+### Community 185 - "SLM Benchmark & ADR-003"
+Cohesion: 0.50
+Nodes (4): Bench SLM em aparelho de entrada 4 GB (A53/A55), fallback_rate (iteracoes que estouram 5 s), RNF-03 Footprint <= 1,2 GB, ADR-003 download do modelo SLM
+
+### Community 186 - "brainstorm cluster"
+Cohesion: 0.50
+Nodes (5): Guia UBS Brainstorm, M8 Estudo de Impacto, Marcos de Entrega M1-M8, Definicao do MVP (v1.0), Usuarios-alvo (rurais, imigrantes, baixo letramento)
+
+### Community 187 - "about_logo_prism cluster"
 Cohesion: 0.50
 Nodes (4): PRISM Sistemas Embarcados logo (teal circuit-tree mark + 'prism' wordmark), About screen, Telessaude UFRR logo (green node-network map of Roraima, TELESSAUDE / UFRR), About screen, PRISM logo source SVG (Inkscape), Telessaude UFRR logo source SVG (traced)
 
-### Community 183 - "MetricKey"
+### Community 188 - "metric_key cluster"
 Cohesion: 0.50
 Nodes (3): kAnonymityMin, MetricKey, wireName
 
-### Community 184 - "Manifest schema: minAppBuild"
+### Community 189 - "Manifest Schema Min App Build"
 Cohesion: 0.50
 Nodes (4): maximum, minimum, type, minAppBuild
 
-### Community 185 - "Requisitos técnicos LGPD"
-Cohesion: 0.50
-Nodes (4): LGPD-RT01..RT11 Requisitos técnicos, LGPD-RT05 consent_record append-only, LGPD-RT07 Better Auth com 2FA TOTP, CAP-14 CMS RBAC + 2FA + dual review clínico
-
-### Community 187 - "Exceções"
+### Community 192 - "README cluster"
 Cohesion: 0.67
-Nodes (3): ManifestFormatException, LlamaShimException, Exception
-
-### Community 188 - "Interface LlamaRunner"
-Cohesion: 0.67
-Nodes (3): IsolateLlamaRunner, LlamaRunner, _FakeRunner
+Nodes (3): Fixtures do sync assinadas pelo packer real, Rotacao de chave sem release (k1/k2, keyId), Chaves de assinatura de pacotes
 
 ## Knowledge Gaps
-- **1924 isolated node(s):** `_filesDir`, `_modelPath`, `_packPath`, `_budgetMillis`, `_rssBudgetMb` (+1919 more)
+- **2278 isolated node(s):** `TermoProposto`, `CodigoDeProblema`, `Regra`, `Termo`, `MapaDeCampos` (+2273 more)
   These have ≤1 connection - possible missing edges or undocumented components.
-- **13 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
+- **14 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
 
 ## Suggested Questions
 _Questions this graph is uniquely positioned to answer:_
 
-- **Why does `definitions` connect `Pack schema: Asset e Document` to `Pack schema: RoutingRuleTerm`, `Pack schema: ServiceDocument`, `Pack schema: SymptomToken`, `Pack schema: traduções`, `Pack schema: Card`, `Pack schema: RoutingRule`, `Pack schema: PackMeta`, `Pack schema: FlowStep e Outcome`?**
-  _High betweenness centrality (0.004) - this node is a cross-community bridge._
-- **Why does `ManifestFormatException` connect `Exceções` to `Manifest do pack (Dart)`, `FSM-B de sync`?**
-  _High betweenness centrality (0.003) - this node is a cross-community bridge._
-- **Why does `RuleModel` connect `Testes do RuleOnlyEngine` to `RuleOnlyEngine`, `Sessão de triagem`, `FSM-B de sync`, `Fonte de regras do pack`, `LlamaEngine`, `Testes da sessão de triagem`, `Regra de roteamento`?**
-  _High betweenness centrality (0.003) - this node is a cross-community bridge._
-- **What connects `_filesDir`, `_modelPath`, `_packPath` to the rest of the system?**
-  _1924 weakly-connected nodes found - possible documentation gaps or missing edges._
-- **Should `Manual de operação e issues` be split into smaller, more focused modules?**
-  _Cohesion score 0.0635814889336016 - nodes in this community are weakly interconnected._
-- **Should `Superfície LGPD do user.db` be split into smaller, more focused modules?**
-  _Cohesion score 0.05782312925170068 - nodes in this community are weakly interconnected._
-- **Should `Ícones placeholder do seed` be split into smaller, more focused modules?**
-  _Cohesion score 0.0726950354609929 - nodes in this community are weakly interconnected._
+- **Why does `ADR-009 Release APK / versionCode / applicationId` connect `release_version cluster` to `Institutional Realignment & ADR-005`, `Release Identity & Versioning`?**
+  _High betweenness centrality (0.275) - this node is a cross-community bridge._
+- **Why does `ADR-005 Enquadramento institucional` connect `Institutional Realignment & ADR-005` to `release_version cluster`, `Spec Architecture & Phases`, `Release Identity & Versioning`, `SLM Benchmark & ADR-003`, `brainstorm cluster`?**
+  _High betweenness centrality (0.134) - this node is a cross-community bridge._
+- **Why does `Minimum Viable Tech Stack` connect `Release Identity & Versioning` to `Institutional Realignment & ADR-005`, `SLM Benchmark & ADR-003`, `Spec Architecture & Phases`, `release_version cluster`?**
+  _High betweenness centrality (0.024) - this node is a cross-community bridge._
+- **What connects `TermoProposto`, `CodigoDeProblema`, `Regra` to the rest of the system?**
+  _2278 weakly-connected nodes found - possible documentation gaps or missing edges._
+- **Should `App UI Screen Tests` be split into smaller, more focused modules?**
+  _Cohesion score 0.03523035230352303 - nodes in this community are weakly interconnected._
+- **Should `UI Contrast & Provenance Tests` be split into smaller, more focused modules?**
+  _Cohesion score 0.03701923076923077 - nodes in this community are weakly interconnected._
+- **Should `CMS Test Support & Approval` be split into smaller, more focused modules?**
+  _Cohesion score 0.10909090909090909 - nodes in this community are weakly interconnected._
